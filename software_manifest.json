@@ -1,8 +1,8 @@
 {
-  "version": "2026.11.03.1",
+  "version": "2026.12.03.1",
   "files": {
     "README.md": "b1b9cbce24c32a1c8167effd8a8bb915887fd6df4d1dd362981639c612d53d46",
-    "app.py": "63df2cf954cec822e73aa77350b51e85b9f68b152395f0679b84bc06e7085a8b",
+    "app.py": "3b15443e379dd30496cadfc4a4d0ce6551304c69552cb1e9f842e1f5a3816abe",
     "build_software_manifest.py": "9d63fa5c98729ea011746e0856ec42e819ad1e3f4e0ddf883aa9a3e801f9dfa5",
     "daily_pipeline.py": "a97f2333f489b4ebdc0acd189eb21b64b44e07e5397968d66f85b5b43c7042b5",
     "install.bat": "75a92f0baf46ec57f96697cf3eb0d831f4be10f4b03337fc76168f8a4bc95ebb",
@@ -26,7 +26,7 @@
     "taistock/data.py": "080129c5b5ac024f5d5b6889a16be23336006e0bc1b11094d9ce1386d7a3d618",
     "taistock/global_market.py": "8f3a64ce007a0b51637016d4bd81e311e6973541a3bcdabaaab9f02265efd23a",
     "taistock/health.py": "580d47be3dc1bd56b34aae93f38201b3b37915b863985bb11b19d0a60859bc82",
-    "taistock/market_calendar.py": "f37ffc712a0dbe89123ac9ded367dfcd366b7a29ed255f9592819d7d99330754",
+    "taistock/market_calendar.py": "827bcca768ada2a4c32e95489884993fcdd36dc77962ec1488ad7cd4dd886d45",
     "taistock/market_history.py": "d5aacc221cd0fd9755c06b8820ed396ec65d0c6f3a2bb0ef3654067973a13189",
     "taistock/mobile.py": "ac752a4f693fe491a612c00e21db415a27f0d43d28e6a642f9abaa470fcc674a",
     "taistock/models.py": "6b0011b8aac66e3eaac33b30bb3b716bd745e84a5e1e116c36872168eb559a63",

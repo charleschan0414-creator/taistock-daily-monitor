@@ -1,7 +1,16 @@
 import unittest
+from unittest.mock import Mock
 
 from build_software_manifest import RELEASE_FILES
-from taistock.market_calendar import parse_dgpa_taipei_closure, parse_twse_holiday
+from taistock.market_calendar import (
+    DGPA_CLOSURE,
+    TPEX_HOLIDAY_2026,
+    TWSE_HOLIDAY,
+    TwseScheduleYearMismatch,
+    market_session_status,
+    parse_dgpa_taipei_closure,
+    parse_twse_holiday,
+)
 
 
 class MarketCalendarTests(unittest.TestCase):
@@ -14,7 +23,7 @@ class MarketCalendarTests(unittest.TestCase):
             "fields": ["日期", "名稱", "說明"],
             "data": [
                 ["2026-01-02", "國曆新年開始交易日", "國曆新年開始交易。"],
-                ["2026-02-11", "農曆春節前最後交易日", "農曆春節前最後交易。"],
+                ["2026-02-11", "農曆春節前最後交易日", "2月12日及2月13日市場無交易。"],
                 ["2026-02-12", "市場無交易，僅辦理結算交割作業", "市場無交易"],
                 ["2026-10-26", "光復節補假", "依規定放假1日。"],
             ],
@@ -23,6 +32,51 @@ class MarketCalendarTests(unittest.TestCase):
         self.assertFalse(parse_twse_holiday(payload, "2026-02-11"))
         self.assertTrue(parse_twse_holiday(payload, "2026-02-12"))
         self.assertTrue(parse_twse_holiday(payload, "2026-10-26"))
+
+    def test_mismatched_twse_year_uses_pinned_2026_stock_calendar(self):
+        client = Mock()
+        client.json.return_value = {
+            "stat": "ok", "queryYear": 2027,
+            "fields": ["日期", "名稱", "說明"],
+            "data": [["2027-01-01", "開國紀念日", "依規定放假1日。"]],
+        }
+        self.assertEqual(market_session_status(client, "2026-12-25"), {
+            "status": "closed", "date": "2026-12-25",
+            "reason": "tpex_calendar_holiday", "source": TPEX_HOLIDAY_2026,
+        })
+        client.text.assert_not_called()
+        client.text.return_value = (
+            "<h2>115年12月3日天然災害停止上班及上課情形</h2>"
+            "<tr><td>無停班停課訊息。</td></tr>"
+        )
+        self.assertEqual(market_session_status(client, "2026-12-03"), {
+            "status": "open", "date": "2026-12-03",
+            "reason": "official_sources_open", "sources": [TPEX_HOLIDAY_2026, DGPA_CLOSURE],
+        })
+        client.text.assert_called_once_with(DGPA_CLOSURE)
+        with self.assertRaisesRegex(ValueError, "DGPA.*日期"):
+            market_session_status(client, "2026-12-04")
+        with self.assertRaises(TwseScheduleYearMismatch):
+            market_session_status(client, "2025-12-03")
+
+        # Non-year failures are not silently allowed through the fallback.
+        client.json.return_value = {"stat": "error", "queryYear": 2027}
+        with self.assertRaisesRegex(ValueError, "來源狀態異常"):
+            market_session_status(client, "2026-12-03")
+
+    def test_actual_row_year_is_verified_and_live_same_year_wins(self):
+        client = Mock()
+        holiday = ["2027-12-24", "行憲紀念日", "補假"]
+        client.json.return_value = {
+            "stat": "ok", "queryYear": 2026,
+            "fields": ["日期", "名稱", "說明"],
+            "data": [holiday],
+        }
+        with self.assertRaises(TwseScheduleYearMismatch):
+            parse_twse_holiday(client.json.return_value, "2026-12-03")
+        client.json.return_value["data"] = [["2026-12-03", "測試休市", "放假"]]
+        self.assertEqual(market_session_status(client, "2026-12-03")["source"], TWSE_HOLIDAY)
+        client.text.assert_not_called()
 
     def test_dgpa_requires_matching_date_and_taipei_full_day_stop_work(self):
         closed = """
