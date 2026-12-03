@@ -120,10 +120,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +34.90%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-03",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "no_new_official_session"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -285,10 +284,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +17.65%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-03",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "no_new_official_session"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -442,10 +440,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +34.90%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-03",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "no_new_official_session"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -607,10 +604,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +17.65%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-03",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "no_new_official_session"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -764,10 +760,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +34.90%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-03",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "no_new_official_session"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -929,10 +924,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +17.65%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-03",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "no_new_official_session"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1086,10 +1080,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走低 -5.37%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-03",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "no_new_official_session"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1234,10 +1227,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +34.90%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-03",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "no_new_official_session"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1399,10 +1391,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +17.65%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-03",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "no_new_official_session"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1554,10 +1545,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走低 -5.37%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-03",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "no_new_official_session"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -17313,17 +17303,40 @@
   "execution_eligibility": {
     "version": "official-day-trade-v1",
     "source_date": "2026-12-03",
-    "execution_for_signal_date": "signal_date_only_recheck_required",
+    "requested_date": "2026-12-04",
+    "execution_for_signal_date": "paused_no_new_official_session",
     "enforced": true,
     "score_effect": "none",
-    "eligible_count": 3,
-    "filtered_count": 0,
-    "filtered_out": [],
+    "eligible_count": 0,
+    "filtered_count": 3,
+    "filtered_out": [
+      {
+        "code": "2367",
+        "name": "燿華",
+        "direction": "long",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-03"
+      },
+      {
+        "code": "2301",
+        "name": "光寶科",
+        "direction": "long",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-03"
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "direction": "short",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-03"
+      }
+    ],
     "sources": [
       "https://www.twse.com.tw/rwd/zh/dayTrading/TWTB4U",
       "https://www.tpex.org.tw/openapi/v1/tpex_securities"
     ],
-    "notice": "官方當沖資格屬執行限制，不改變策略分數；空方另排除暫停先賣後買標的。"
+    "notice": "官方兩市場未同時提供新交易日資料；沿用觀察資料並暫停所有可執行訊號。"
   },
   "broker_risk_research": {
     "version": "broker-risk-v1",
@@ -17347,6 +17360,15 @@
     "complete_trading_days": 6,
     "latest_complete_date": "2026-12-03",
     "network_requests": 0,
-    "cache_hits": 24
+    "cache_hits": 24,
+    "latest_official_quote_date": "2026-12-03",
+    "carried_forward": true,
+    "session_checked_at": "2026-12-04T06:16:11+08:00"
+  },
+  "market_session": {
+    "status": "paused_no_new_official_session",
+    "requested_date": "2026-12-04",
+    "latest_official_date": "2026-12-03",
+    "notice": "2026-12-04 官方尚無新交易日資料；沿用 2026-12-03 觀察資料並暫停執行。"
   }
 }
