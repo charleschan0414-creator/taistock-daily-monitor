@@ -13,7 +13,7 @@ from taistock.broker_risk import enrich_broker_risk
 from taistock.day_trading import (TPEX_DAY_TRADE, TWSE_DAY_TRADE,
                                   fetch_and_apply_execution_eligibility,
                                   pause_execution_for_closed_market)
-from taistock.market_calendar import (DGPA_CLOSURE, TWSE_HOLIDAY,
+from taistock.market_calendar import (DGPA_CLOSURE, TPEX_HOLIDAY_2026, TWSE_HOLIDAY,
                                       latest_official_quote_date, market_session_status)
 from taistock.net import HttpClient
 from taistock.notify import notify, build_summary
@@ -86,6 +86,8 @@ def _validate_standalone_update_result(result):
         recognized_closure = (
             (closure_reason == "weekend" and closure_source == "calendar" and requested.weekday() >= 5)
             or (closure_reason == "twse_holiday" and closure_source == TWSE_HOLIDAY)
+            or (closure_reason == "tpex_calendar_holiday"
+                and closure_source == TPEX_HOLIDAY_2026 and requested.year == 2026)
             or (closure_reason == "taipei_disaster_stop_work" and closure_source == DGPA_CLOSURE)
         )
         if not recognized_closure or eligibility.get("sources") != [closure_source]:

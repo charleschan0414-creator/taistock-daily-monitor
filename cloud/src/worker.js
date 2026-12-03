@@ -84,11 +84,13 @@ function pausedSession(latest) {
       || execution.source_date !== latest.data_date) return null;
   const closureSources = {
     weekend: 'calendar',
+    tpex_calendar_holiday: 'https://www.tpex.org.tw/storage/eb_data/11411/114007545811-1.pdf',
     twse_holiday: 'https://www.twse.com.tw/rwd/zh/holidaySchedule/holidaySchedule',
     taipei_disaster_stop_work: 'https://www.dgpa.gov.tw/typh/daily/nds.html',
   };
   const hasClosure = session.closure_reason !== undefined || session.closure_source !== undefined;
   if (hasClosure && closureSources[session.closure_reason] !== session.closure_source) return null;
+  if (session.closure_reason === 'tpex_calendar_holiday' && !session.requested_date.startsWith('2026-')) return null;
   const collection = latest?.data_collection;
   if (hasClosure && (collection?.latest_official_quote_date !== latest.data_date
       || taipeiDateOfTimestamp(collection?.session_checked_at) !== session.requested_date)) return null;
