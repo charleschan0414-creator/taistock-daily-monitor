@@ -1,7 +1,4 @@
 {
-  "started_at": "2026-12-04T19:39:20+08:00",
-  "completed_at": "2026-12-04T19:40:14+08:00",
-  "status": "success",
   "data_date": "2026-12-04",
   "strategy_campaign": {
     "id": "one_month_winrate_pf_20261020",
@@ -682,9 +679,71 @@
       "snapshot_id": "2026-12-04:post_close"
     }
   },
+  "started_at": "2026-12-07T12:31:29+08:00",
+  "completed_at": "2026-12-07T12:31:44+08:00",
+  "status": "success",
+  "run_mode": "market_closed_carry_forward",
+  "market_session": {
+    "status": "paused_no_new_official_session",
+    "requested_date": "2026-12-07",
+    "latest_official_date": "2026-12-04",
+    "notice": "2026-12-07 官方尚無新交易日資料；沿用 2026-12-04 觀察資料並暫停執行。"
+  },
+  "execution_eligibility": {
+    "version": "official-day-trade-v1",
+    "source_date": "2026-12-04",
+    "requested_date": "2026-12-07",
+    "execution_for_signal_date": "paused_no_new_official_session",
+    "enforced": true,
+    "score_effect": "none",
+    "eligible_count": 0,
+    "filtered_count": 5,
+    "filtered_out": [
+      {
+        "code": "6213",
+        "name": "聯茂",
+        "direction": "long",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-04"
+      },
+      {
+        "code": "3029",
+        "name": "零壹",
+        "direction": "long",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-04"
+      },
+      {
+        "code": "2883",
+        "name": "凱基金",
+        "direction": "short",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-04"
+      },
+      {
+        "code": "2618",
+        "name": "長榮航",
+        "direction": "short",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-04"
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "direction": "short",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-04"
+      }
+    ],
+    "sources": [
+      "https://www.twse.com.tw/rwd/zh/dayTrading/TWTB4U",
+      "https://www.tpex.org.tw/openapi/v1/tpex_securities"
+    ],
+    "notice": "官方兩市場未同時提供新交易日資料；沿用觀察資料並暫停所有可執行訊號。"
+  },
   "health": {
     "overall": "ok",
-    "generated_at": "2026-12-04T19:40:14+08:00",
+    "generated_at": "2026-12-07T12:31:44+08:00",
     "sources": {
       "daily_status": {
         "status": "ok",
@@ -713,12 +772,17 @@
       }
     },
     "latest_data_date": "2026-12-04",
-    "market_session": null,
+    "market_session": {
+      "status": "paused_no_new_official_session",
+      "requested_date": "2026-12-07",
+      "latest_official_date": "2026-12-04",
+      "notice": "2026-12-07 官方尚無新交易日資料；沿用 2026-12-04 觀察資料並暫停執行。"
+    },
     "pipeline": {
       "status": "success",
-      "completed_at": "2026-12-04T19:40:14+08:00",
+      "completed_at": "2026-12-07T12:31:44+08:00",
       "data_date": "2026-12-04",
-      "freshness": "fresh"
+      "freshness": "paused"
     },
     "strategy": {
       "version": 2,
@@ -738,7 +802,7 @@
       "remaining": 49
     },
     "desktop_version": "2026.12.03.1",
-    "next_update": "2026-12-05T06:30:00+08:00",
+    "next_update": "2026-12-08T06:30:00+08:00",
     "recent_error": null
   }
 }
