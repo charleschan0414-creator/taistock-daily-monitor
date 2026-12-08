@@ -1,10 +1,9 @@
 {
   "period": {
-    "from": "2026-07-13",
-    "to": "2026-12-04"
+    "from": "2026-07-14",
+    "to": "2026-12-07"
   },
   "signal_dates": [
-    "2026-07-13",
     "2026-07-14",
     "2026-07-15",
     "2026-07-16",
@@ -103,64 +102,50 @@
     "2026-12-01",
     "2026-12-02",
     "2026-12-03",
-    "2026-12-04"
+    "2026-12-04",
+    "2026-12-07"
   ],
   "metrics": {
-    "signals": 1648,
-    "trades": 1247,
-    "triggered": 1247,
-    "untriggered": 401,
+    "signals": 1640,
+    "trades": 1241,
+    "triggered": 1241,
+    "untriggered": 399,
     "unresolved": 0,
-    "win_rate": 0.404971932638332,
-    "average_return": -0.005019860112132323,
-    "median_return": -0.009950248756218869,
-    "cumulative_return": -0.435041819197469,
-    "max_drawdown": -0.44500606839359425,
-    "profit_factor": 0.7028333745462598,
+    "win_rate": 0.40128928283642223,
+    "average_return": -0.005226804998067065,
+    "median_return": -0.010309278350515464,
+    "cumulative_return": -0.44436030371641133,
+    "max_drawdown": -0.44500606839359413,
+    "profit_factor": 0.6915430300297079,
     "signal_days": 100,
     "long": {
-      "signals": 910,
-      "trades": 713,
-      "triggered": 713,
-      "untriggered": 197,
+      "signals": 902,
+      "trades": 708,
+      "triggered": 708,
+      "untriggered": 194,
       "unresolved": 0,
-      "win_rate": 0.40252454417952316,
-      "average_return": -0.005347173860231995,
-      "median_return": -0.012804097311139566,
-      "cumulative_return": -0.4948081402353892,
-      "max_drawdown": -0.4948081402353892,
-      "profit_factor": 0.7129473492244928
+      "win_rate": 0.4025423728813559,
+      "average_return": -0.005343862024411837,
+      "median_return": -0.012812305065826193,
+      "cumulative_return": -0.5045823936444804,
+      "max_drawdown": -0.5065514264372202,
+      "profit_factor": 0.7128906132823278
     },
     "short": {
       "signals": 738,
-      "trades": 534,
-      "triggered": 534,
-      "untriggered": 204,
+      "trades": 533,
+      "triggered": 533,
+      "untriggered": 205,
       "unresolved": 0,
-      "win_rate": 0.40823970037453183,
-      "average_return": -0.004582828834238943,
-      "median_return": -0.0062435031185030885,
-      "cumulative_return": -0.49306790222463603,
-      "max_drawdown": -0.5276714641065543,
-      "profit_factor": 0.685574309535727
+      "win_rate": 0.399624765478424,
+      "average_return": -0.005071314614104414,
+      "median_return": -0.006459948320413436,
+      "cumulative_return": -0.5059614929568428,
+      "max_drawdown": -0.5276714641065541,
+      "profit_factor": 0.6557115719542524
     }
   },
   "walk_forward": [
-    {
-      "signal_date": "2026-07-13",
-      "weights": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "sample_count": 0,
-      "changed": false,
-      "baseline_metric": null,
-      "selected_metric": null,
-      "applied": false,
-      "research_only": true
-    },
     {
       "signal_date": "2026-07-14",
       "weights": {
@@ -184,7 +169,7 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 17,
+      "sample_count": 0,
       "changed": false,
       "baseline_metric": null,
       "selected_metric": null,
@@ -199,7 +184,7 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 29,
+      "sample_count": 12,
       "changed": false,
       "baseline_metric": null,
       "selected_metric": null,
@@ -209,15 +194,15 @@
     {
       "signal_date": "2026-07-17",
       "weights": {
-        "volume_growth_pct": 0.25,
-        "ma5_distance_pct": 0.2,
-        "institutional_lots": 0.45,
+        "volume_growth_pct": 0.35,
+        "ma5_distance_pct": 0.3,
+        "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 35,
-      "changed": true,
-      "baseline_metric": -0.01109325131443383,
-      "selected_metric": -0.011065934572638306,
+      "sample_count": 18,
+      "changed": false,
+      "baseline_metric": null,
+      "selected_metric": null,
       "applied": false,
       "research_only": true
     },
@@ -229,10 +214,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 49,
+      "sample_count": 32,
       "changed": true,
-      "baseline_metric": -0.008572161882562677,
-      "selected_metric": -0.0057077635139656645,
+      "baseline_metric": -0.01994576327742632,
+      "selected_metric": -0.01139955059019862,
       "applied": false,
       "research_only": true
     },
@@ -244,10 +229,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 68,
+      "sample_count": 51,
       "changed": true,
-      "baseline_metric": -0.003739051221477546,
-      "selected_metric": -0.0004962644625432177,
+      "baseline_metric": -0.011060974602353994,
+      "selected_metric": -0.0034622300068623234,
       "applied": false,
       "research_only": true
     },
@@ -259,10 +244,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 79,
+      "sample_count": 62,
       "changed": true,
-      "baseline_metric": -0.0031510895553858785,
-      "selected_metric": -0.0003481196105536515,
+      "baseline_metric": -0.008891035926868702,
+      "selected_metric": -0.002691263075611023,
       "applied": false,
       "research_only": true
     },
@@ -274,10 +259,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 90,
+      "sample_count": 73,
       "changed": true,
-      "baseline_metric": -0.004926365035584036,
-      "selected_metric": -0.0013844533383332045,
+      "baseline_metric": -0.010005532925186082,
+      "selected_metric": -0.0035097951805109395,
       "applied": false,
       "research_only": true
     },
@@ -289,10 +274,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 107,
+      "sample_count": 90,
       "changed": true,
-      "baseline_metric": -0.0009971249720682508,
-      "selected_metric": 0.00016333438814263772,
+      "baseline_metric": -0.004789377439796321,
+      "selected_metric": -0.0014372746585131575,
       "applied": false,
       "research_only": true
     },
@@ -304,10 +289,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 119,
+      "sample_count": 102,
       "changed": true,
-      "baseline_metric": -0.001122918943384616,
-      "selected_metric": 0.0002572129602340476,
+      "baseline_metric": -0.004456864099061223,
+      "selected_metric": -0.001131585134078347,
       "applied": false,
       "research_only": true
     },
@@ -319,10 +304,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 132,
+      "sample_count": 115,
       "changed": true,
-      "baseline_metric": 0.0011859849147270595,
-      "selected_metric": 0.002841896731432132,
+      "baseline_metric": -0.0015209770171952944,
+      "selected_metric": 0.001894596622176457,
       "applied": false,
       "research_only": true
     },
@@ -334,25 +319,25 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 145,
+      "sample_count": 128,
       "changed": true,
-      "baseline_metric": -0.0014809721558025554,
-      "selected_metric": 0.0009858165173032252,
+      "baseline_metric": -0.0041839336015856345,
+      "selected_metric": -5.236160243977314e-05,
       "applied": false,
       "research_only": true
     },
     {
       "signal_date": "2026-07-30",
       "weights": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
+        "volume_growth_pct": 0.25,
+        "ma5_distance_pct": 0.2,
+        "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 163,
-      "changed": false,
-      "baseline_metric": -0.00022981384368381597,
-      "selected_metric": -0.00022981384368381597,
+      "sample_count": 146,
+      "changed": true,
+      "baseline_metric": -0.002573309856930366,
+      "selected_metric": -0.00131311723903356,
       "applied": false,
       "research_only": true
     },
@@ -364,10 +349,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 181,
+      "sample_count": 164,
       "changed": true,
-      "baseline_metric": -0.002613724455330963,
-      "selected_metric": -0.0004833216500315937,
+      "baseline_metric": -0.004960588351777563,
+      "selected_metric": -0.001470898263761994,
       "applied": false,
       "research_only": true
     },
@@ -379,10 +364,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 184,
+      "sample_count": 167,
       "changed": true,
-      "baseline_metric": -0.0025749527945300413,
-      "selected_metric": -0.0005234537968343521,
+      "baseline_metric": -0.004824840402254703,
+      "selected_metric": -0.001474737917759757,
       "applied": false,
       "research_only": true
     },
@@ -394,10 +379,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 198,
+      "sample_count": 181,
       "changed": true,
-      "baseline_metric": -0.004348914778873806,
-      "selected_metric": -0.002438898470674371,
+      "baseline_metric": -0.006563548636718402,
+      "selected_metric": -0.0034616018918156733,
       "applied": false,
       "research_only": true
     },
@@ -409,10 +394,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 208,
+      "sample_count": 191,
       "changed": true,
-      "baseline_metric": -0.0016936853237364356,
-      "selected_metric": -1.0158933156279989e-07,
+      "baseline_metric": -0.0035724665393064123,
+      "selected_metric": -0.0007840808516808571,
       "applied": false,
       "research_only": true
     },
@@ -424,10 +409,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 221,
+      "sample_count": 204,
       "changed": true,
-      "baseline_metric": -0.0019935553145335946,
-      "selected_metric": -0.0008557132045920639,
+      "baseline_metric": -0.003770471289795648,
+      "selected_metric": -0.0016443139090646615,
       "applied": false,
       "research_only": true
     },
@@ -439,10 +424,10 @@
         "institutional_lots": 0.2,
         "volume_rank": 0.1
       },
-      "sample_count": 230,
+      "sample_count": 213,
       "changed": true,
-      "baseline_metric": -0.001837658133102366,
-      "selected_metric": -4.0102879265679956e-05,
+      "baseline_metric": -0.003497433917049675,
+      "selected_metric": -0.0010042710748627331,
       "applied": false,
       "research_only": true
     },
@@ -454,10 +439,10 @@
         "institutional_lots": 0.2,
         "volume_rank": 0.1
       },
-      "sample_count": 239,
+      "sample_count": 222,
       "changed": true,
-      "baseline_metric": -0.002663392799230743,
-      "selected_metric": -0.0004051402752465158,
+      "baseline_metric": -0.004322924275775388,
+      "selected_metric": -0.001362423370736646,
       "applied": false,
       "research_only": true
     },
@@ -469,55 +454,55 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 249,
+      "sample_count": 232,
       "changed": true,
-      "baseline_metric": -0.0024004585062337215,
-      "selected_metric": -0.00019596677924196517,
+      "baseline_metric": -0.003953186328914941,
+      "selected_metric": -0.0008383870289072519,
       "applied": false,
       "research_only": true
     },
     {
       "signal_date": "2026-08-12",
       "weights": {
-        "volume_growth_pct": 0.45,
-        "ma5_distance_pct": 0.25,
-        "institutional_lots": 0.2,
+        "volume_growth_pct": 0.25,
+        "ma5_distance_pct": 0.2,
+        "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 267,
+      "sample_count": 250,
       "changed": true,
-      "baseline_metric": -0.002454836932885716,
-      "selected_metric": -0.00042240966129991175,
+      "baseline_metric": -0.003928704261039082,
+      "selected_metric": -0.001139899294616505,
       "applied": false,
       "research_only": true
     },
     {
       "signal_date": "2026-08-13",
       "weights": {
-        "volume_growth_pct": 0.45,
-        "ma5_distance_pct": 0.25,
-        "institutional_lots": 0.2,
+        "volume_growth_pct": 0.25,
+        "ma5_distance_pct": 0.2,
+        "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 280,
+      "sample_count": 263,
       "changed": true,
-      "baseline_metric": -0.0022055701131587988,
-      "selected_metric": -0.00022736086408568264,
+      "baseline_metric": -0.0035932807339181506,
+      "selected_metric": -0.0010279456192247385,
       "applied": false,
       "research_only": true
     },
     {
       "signal_date": "2026-08-14",
       "weights": {
-        "volume_growth_pct": 0.45,
-        "ma5_distance_pct": 0.25,
-        "institutional_lots": 0.2,
+        "volume_growth_pct": 0.25,
+        "ma5_distance_pct": 0.2,
+        "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 291,
+      "sample_count": 274,
       "changed": true,
-      "baseline_metric": -0.002650190335400955,
-      "selected_metric": -0.0007618996885584349,
+      "baseline_metric": -0.00399299188956425,
+      "selected_metric": -0.0015498155898562382,
       "applied": false,
       "research_only": true
     },
@@ -529,10 +514,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 309,
+      "sample_count": 292,
       "changed": true,
-      "baseline_metric": -0.0031020698772080764,
-      "selected_metric": -0.001006238259367213,
+      "baseline_metric": -0.0044043749762642725,
+      "selected_metric": -0.0015686853490990504,
       "applied": false,
       "research_only": true
     },
@@ -544,10 +529,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 320,
+      "sample_count": 303,
       "changed": true,
-      "baseline_metric": -0.0034321814808520503,
-      "selected_metric": -0.0014236761804212233,
+      "baseline_metric": -0.00469221729749902,
+      "selected_metric": -0.001979818523688807,
       "applied": false,
       "research_only": true
     },
@@ -559,10 +544,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 329,
+      "sample_count": 312,
       "changed": true,
-      "baseline_metric": -0.002522130617255597,
-      "selected_metric": -0.0007161241859490442,
+      "baseline_metric": -0.0036917461555590904,
+      "selected_metric": -0.001219612598477471,
       "applied": false,
       "research_only": true
     },
@@ -574,10 +559,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 348,
+      "sample_count": 331,
       "changed": true,
-      "baseline_metric": -0.002518162264288644,
-      "selected_metric": -0.0006347159093998648,
+      "baseline_metric": -0.0036408344469413194,
+      "selected_metric": -0.0011148084543651875,
       "applied": false,
       "research_only": true
     },
@@ -589,10 +574,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 363,
+      "sample_count": 346,
       "changed": true,
-      "baseline_metric": -0.003466846127242371,
-      "selected_metric": -0.0009485794134336136,
+      "baseline_metric": -0.004582826451445087,
+      "selected_metric": -0.001422278533747722,
       "applied": false,
       "research_only": true
     },
@@ -604,10 +589,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 379,
+      "sample_count": 362,
       "changed": true,
-      "baseline_metric": -0.003828182445664506,
-      "selected_metric": -0.0004674884115314792,
+      "baseline_metric": -0.00491621299187535,
+      "selected_metric": -0.0009058249347264674,
       "applied": false,
       "research_only": true
     },
@@ -619,10 +604,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 389,
+      "sample_count": 372,
       "changed": true,
-      "baseline_metric": -0.0038609363312871446,
-      "selected_metric": -0.000502237600112939,
+      "baseline_metric": -0.004911278425334123,
+      "selected_metric": -0.0009261602899288726,
       "applied": false,
       "research_only": true
     },
@@ -634,10 +619,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 403,
+      "sample_count": 386,
       "changed": true,
-      "baseline_metric": -0.003300891991352752,
-      "selected_metric": -0.0009796058872419437,
+      "baseline_metric": -0.004295703518710718,
+      "selected_metric": -0.0014053715286893626,
       "applied": false,
       "research_only": true
     },
@@ -649,10 +634,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 419,
+      "sample_count": 402,
       "changed": true,
-      "baseline_metric": -0.003707968919712654,
-      "selected_metric": -0.001450070564284777,
+      "baseline_metric": -0.004683189293770683,
+      "selected_metric": -0.0018773261735853764,
       "applied": false,
       "research_only": true
     },
@@ -664,10 +649,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 430,
+      "sample_count": 413,
       "changed": true,
-      "baseline_metric": -0.003924041544918365,
-      "selected_metric": -0.0017367025130976097,
+      "baseline_metric": -0.004874773281916643,
+      "selected_metric": -0.0021594218752857006,
       "applied": false,
       "research_only": true
     },
@@ -679,10 +664,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 443,
+      "sample_count": 426,
       "changed": true,
-      "baseline_metric": -0.004033417141261393,
-      "selected_metric": -0.0019192433499915457,
+      "baseline_metric": -0.004957856498864195,
+      "selected_metric": -0.0023344571332641947,
       "applied": false,
       "research_only": true
     },
@@ -694,10 +679,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 455,
+      "sample_count": 438,
       "changed": true,
-      "baseline_metric": -0.003785149676089872,
-      "selected_metric": -0.0017866498850267914,
+      "baseline_metric": -0.0046740524633055724,
+      "selected_metric": -0.002185263448655883,
       "applied": false,
       "research_only": true
     },
@@ -709,10 +694,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 470,
+      "sample_count": 453,
       "changed": true,
-      "baseline_metric": -0.0037385468432072845,
-      "selected_metric": -0.0017971470461745779,
+      "baseline_metric": -0.004599934759243624,
+      "selected_metric": -0.0021843454214953957,
       "applied": false,
       "research_only": true
     },
@@ -724,10 +709,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 474,
+      "sample_count": 457,
       "changed": true,
-      "baseline_metric": -0.0036875207198938517,
-      "selected_metric": -0.0018000486950009423,
+      "baseline_metric": -0.00452283966337734,
+      "selected_metric": -0.002176267163850491,
       "applied": false,
       "research_only": true
     },
@@ -739,10 +724,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 489,
+      "sample_count": 472,
       "changed": true,
-      "baseline_metric": -0.003465089260064851,
-      "selected_metric": -0.0014002688435013544,
+      "baseline_metric": -0.00427102624790077,
+      "selected_metric": -0.0017549318034523155,
       "applied": false,
       "research_only": true
     },
@@ -754,10 +739,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 506,
+      "sample_count": 489,
       "changed": true,
-      "baseline_metric": -0.0037274597492515478,
-      "selected_metric": -0.0020096945806849734,
+      "baseline_metric": -0.004518705750637488,
+      "selected_metric": -0.0023712430211016823,
       "applied": false,
       "research_only": true
     },
@@ -769,10 +754,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 515,
+      "sample_count": 498,
       "changed": true,
-      "baseline_metric": -0.004623912111857935,
-      "selected_metric": -0.0028449096184262907,
+      "baseline_metric": -0.005417926701697045,
+      "selected_metric": -0.00321892296929891,
       "applied": false,
       "research_only": true
     },
@@ -784,10 +769,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 526,
+      "sample_count": 509,
       "changed": true,
-      "baseline_metric": -0.004953701958331556,
-      "selected_metric": -0.0032151204216190965,
+      "baseline_metric": -0.005735813349622833,
+      "selected_metric": -0.0035890362712691568,
       "applied": false,
       "research_only": true
     },
@@ -799,10 +784,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 537,
+      "sample_count": 520,
       "changed": true,
-      "baseline_metric": -0.005166722776296474,
-      "selected_metric": -0.0036671888767498204,
+      "baseline_metric": -0.005934606903254591,
+      "selected_metric": -0.004043058541536898,
       "applied": false,
       "research_only": true
     },
@@ -814,10 +799,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 547,
+      "sample_count": 530,
       "changed": true,
-      "baseline_metric": -0.005117468124901728,
-      "selected_metric": -0.003653637413439519,
+      "baseline_metric": -0.005865422037753678,
+      "selected_metric": -0.004020009001931539,
       "applied": false,
       "research_only": true
     },
@@ -829,10 +814,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 559,
+      "sample_count": 542,
       "changed": true,
-      "baseline_metric": -0.005069241138698087,
-      "selected_metric": -0.00349625309389229,
+      "baseline_metric": -0.005798238363477285,
+      "selected_metric": -0.0038501543036214706,
       "applied": false,
       "research_only": true
     },
@@ -844,10 +829,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 577,
+      "sample_count": 560,
       "changed": true,
-      "baseline_metric": -0.0047836610542971465,
-      "selected_metric": -0.004018988882049884,
+      "baseline_metric": -0.005489063457932621,
+      "selected_metric": -0.004376816477323911,
       "applied": false,
       "research_only": true
     },
@@ -859,10 +844,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 593,
+      "sample_count": 576,
       "changed": true,
-      "baseline_metric": -0.004834812472996846,
-      "selected_metric": -0.00416047397946246,
+      "baseline_metric": -0.005525345536065597,
+      "selected_metric": -0.004513384699785091,
       "applied": false,
       "research_only": true
     },
@@ -874,10 +859,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 603,
+      "sample_count": 586,
       "changed": true,
-      "baseline_metric": -0.0047820787638256,
-      "selected_metric": -0.0041223998027593535,
+      "baseline_metric": -0.005456094787511241,
+      "selected_metric": -0.0044666219698147455,
       "applied": false,
       "research_only": true
     },
@@ -889,10 +874,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 615,
+      "sample_count": 598,
       "changed": true,
-      "baseline_metric": -0.004743359265241716,
-      "selected_metric": -0.0040788066615684414,
+      "baseline_metric": -0.005401881038443237,
+      "selected_metric": -0.004414598061053261,
       "applied": false,
       "research_only": true
     },
@@ -904,10 +889,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 624,
+      "sample_count": 607,
       "changed": true,
-      "baseline_metric": -0.0046979454807808485,
-      "selected_metric": -0.004087011173443805,
+      "baseline_metric": -0.005341489901691681,
+      "selected_metric": -0.0044158326391497,
       "applied": false,
       "research_only": true
     },
@@ -919,10 +904,10 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 638,
+      "sample_count": 621,
       "changed": true,
-      "baseline_metric": -0.004651116272684434,
-      "selected_metric": -0.004046364898361193,
+      "baseline_metric": -0.005280277909657616,
+      "selected_metric": -0.004367489119467328,
       "applied": false,
       "research_only": true
     },
@@ -934,25 +919,25 @@
         "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 648,
+      "sample_count": 631,
       "changed": true,
-      "baseline_metric": -0.0043928470379381536,
-      "selected_metric": -0.0037942042633555507,
+      "baseline_metric": -0.005010197333607564,
+      "selected_metric": -0.004106818737130578,
       "applied": false,
       "research_only": true
     },
     {
       "signal_date": "2026-09-24",
       "weights": {
-        "volume_growth_pct": 0.45,
-        "ma5_distance_pct": 0.25,
-        "institutional_lots": 0.2,
+        "volume_growth_pct": 0.25,
+        "ma5_distance_pct": 0.2,
+        "institutional_lots": 0.45,
         "volume_rank": 0.1
       },
-      "sample_count": 662,
+      "sample_count": 645,
       "changed": true,
-      "baseline_metric": -0.004252385968383656,
-      "selected_metric": -0.003619193288126843,
+      "baseline_metric": -0.004854426943543493,
+      "selected_metric": -0.004002551497623111,
       "applied": false,
       "research_only": true
     },
@@ -964,10 +949,10 @@
         "institutional_lots": 0.2,
         "volume_rank": 0.1
       },
-      "sample_count": 677,
+      "sample_count": 660,
       "changed": true,
-      "baseline_metric": -0.0043275108984298745,
-      "selected_metric": -0.0037066132216731925,
+      "baseline_metric": -0.004919117892498352,
+      "selected_metric": -0.004094242638896142,
       "applied": false,
       "research_only": true
     },
@@ -979,10 +964,10 @@
         "institutional_lots": 0.2,
         "volume_rank": 0.1
       },
-      "sample_count": 685,
+      "sample_count": 668,
       "changed": true,
-      "baseline_metric": -0.0043711004581516045,
-      "selected_metric": -0.0036863313547511353,
+      "baseline_metric": -0.0049520663369900485,
+      "selected_metric": -0.004066040164514958,
       "applied": false,
       "research_only": true
     },
@@ -994,40 +979,40 @@
         "institutional_lots": 0.2,
         "volume_rank": 0.1
       },
-      "sample_count": 697,
+      "sample_count": 680,
       "changed": true,
-      "baseline_metric": -0.004055705441175374,
-      "selected_metric": -0.0033837357602683705,
+      "baseline_metric": -0.0046195977791411574,
+      "selected_metric": -0.003750448295665592,
       "applied": false,
       "research_only": true
     },
     {
       "signal_date": "2026-10-02",
       "weights": {
-        "volume_growth_pct": 0.25,
-        "ma5_distance_pct": 0.4,
-        "institutional_lots": 0.25,
+        "volume_growth_pct": 0.45,
+        "ma5_distance_pct": 0.25,
+        "institutional_lots": 0.2,
         "volume_rank": 0.1
       },
-      "sample_count": 704,
+      "sample_count": 687,
       "changed": true,
-      "baseline_metric": -0.00439842266098942,
-      "selected_metric": -0.003720043341203168,
+      "baseline_metric": -0.0049581808845972275,
+      "selected_metric": -0.004105277185859523,
       "applied": false,
       "research_only": true
     },
     {
       "signal_date": "2026-10-05",
       "weights": {
-        "volume_growth_pct": 0.25,
-        "ma5_distance_pct": 0.4,
-        "institutional_lots": 0.25,
+        "volume_growth_pct": 0.45,
+        "ma5_distance_pct": 0.25,
+        "institutional_lots": 0.2,
         "volume_rank": 0.1
       },
-      "sample_count": 722,
+      "sample_count": 705,
       "changed": true,
-      "baseline_metric": -0.004147692904622663,
-      "selected_metric": -0.0034801732868223936,
+      "baseline_metric": -0.004692579789148368,
+      "selected_metric": -0.003993180125288247,
       "applied": false,
       "research_only": true
     },
@@ -1039,10 +1024,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 733,
+      "sample_count": 716,
       "changed": true,
-      "baseline_metric": -0.004276458722466971,
-      "selected_metric": -0.0036207536111764415,
+      "baseline_metric": -0.0048138479301155345,
+      "selected_metric": -0.004146328312315263,
       "applied": false,
       "research_only": true
     },
@@ -1054,10 +1039,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 750,
+      "sample_count": 733,
       "changed": true,
-      "baseline_metric": -0.0044845351923699,
-      "selected_metric": -0.00391740749040813,
+      "baseline_metric": -0.005016095855987566,
+      "selected_metric": -0.004438930495583994,
       "applied": false,
       "research_only": true
     },
@@ -1069,10 +1054,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 762,
+      "sample_count": 745,
       "changed": true,
-      "baseline_metric": -0.004586443479523967,
-      "selected_metric": -0.004071378275666514,
+      "baseline_metric": -0.005110531927898788,
+      "selected_metric": -0.004586509068322074,
       "applied": false,
       "research_only": true
     },
@@ -1084,10 +1069,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 774,
+      "sample_count": 757,
       "changed": true,
-      "baseline_metric": -0.004423482541307642,
-      "selected_metric": -0.003917073895498214,
+      "baseline_metric": -0.00493582655572364,
+      "selected_metric": -0.004420761351866186,
       "applied": false,
       "research_only": true
     },
@@ -1099,10 +1084,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 790,
+      "sample_count": 773,
       "changed": true,
-      "baseline_metric": -0.004512587990500107,
-      "selected_metric": -0.0041403413332187725,
+      "baseline_metric": -0.00501781875171907,
+      "selected_metric": -0.004639315848096872,
       "applied": false,
       "research_only": true
     },
@@ -1114,10 +1099,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 802,
+      "sample_count": 785,
       "changed": true,
-      "baseline_metric": -0.0043545369543234675,
-      "selected_metric": -0.00398834308821744,
+      "baseline_metric": -0.00484880438004829,
+      "selected_metric": -0.004476557722766954,
       "applied": false,
       "research_only": true
     },
@@ -1129,10 +1114,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 818,
+      "sample_count": 801,
       "changed": true,
-      "baseline_metric": -0.00412603004837013,
-      "selected_metric": -0.0038023627155657747,
+      "baseline_metric": -0.004608545045937583,
+      "selected_metric": -0.004279614829672991,
       "applied": false,
       "research_only": true
     },
@@ -1144,10 +1129,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 823,
+      "sample_count": 806,
       "changed": true,
-      "baseline_metric": -0.004418419112580242,
-      "selected_metric": -0.004099848903127136,
+      "baseline_metric": -0.004897892095213977,
+      "selected_metric": -0.004574224762409619,
       "applied": false,
       "research_only": true
     },
@@ -1159,10 +1144,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 836,
+      "sample_count": 819,
       "changed": true,
-      "baseline_metric": -0.004291844894647654,
-      "selected_metric": -0.003978213758209326,
+      "baseline_metric": -0.004761773826878771,
+      "selected_metric": -0.0044432036174256615,
       "applied": false,
       "research_only": true
     },
@@ -1174,10 +1159,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 846,
+      "sample_count": 829,
       "changed": true,
-      "baseline_metric": -0.004408886664513392,
-      "selected_metric": -0.004100043789700076,
+      "baseline_metric": -0.004873344477948146,
+      "selected_metric": -0.004559713341509814,
       "applied": false,
       "research_only": true
     },
@@ -1189,25 +1174,25 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 865,
+      "sample_count": 848,
       "changed": true,
-      "baseline_metric": -0.004126187578742146,
-      "selected_metric": -0.0038219889576854215,
+      "baseline_metric": -0.004579238416616504,
+      "selected_metric": -0.004270395541803184,
       "applied": false,
       "research_only": true
     },
     {
       "signal_date": "2026-10-22",
       "weights": {
-        "volume_growth_pct": 0.25,
-        "ma5_distance_pct": 0.4,
-        "institutional_lots": 0.25,
+        "volume_growth_pct": 0.45,
+        "ma5_distance_pct": 0.25,
+        "institutional_lots": 0.2,
         "volume_rank": 0.1
       },
-      "sample_count": 876,
+      "sample_count": 859,
       "changed": true,
-      "baseline_metric": -0.0044870719678581535,
-      "selected_metric": -0.004187379993039306,
+      "baseline_metric": -0.004938736844097047,
+      "selected_metric": -0.004540585380019952,
       "applied": false,
       "research_only": true
     },
@@ -1219,10 +1204,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 894,
+      "sample_count": 877,
       "changed": true,
-      "baseline_metric": -0.004826807150007361,
-      "selected_metric": -0.004280206360450477,
+      "baseline_metric": -0.005276813808556037,
+      "selected_metric": -0.004722115229524233,
       "applied": false,
       "research_only": true
     },
@@ -1234,10 +1219,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 909,
+      "sample_count": 892,
       "changed": true,
-      "baseline_metric": -0.004979492562134966,
-      "selected_metric": -0.0044407565321400505,
+      "baseline_metric": -0.005425158764531509,
+      "selected_metric": -0.004878557974974621,
       "applied": false,
       "research_only": true
     },
@@ -1249,10 +1234,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 920,
+      "sample_count": 903,
       "changed": true,
-      "baseline_metric": -0.00503508070761586,
-      "selected_metric": -0.004320658092782733,
+      "baseline_metric": -0.005475134276099948,
+      "selected_metric": -0.004750432199182888,
       "applied": false,
       "research_only": true
     },
@@ -1264,10 +1249,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 933,
+      "sample_count": 916,
       "changed": true,
-      "baseline_metric": -0.005050507872864766,
-      "selected_metric": -0.00434607718271462,
+      "baseline_metric": -0.005484538371799418,
+      "selected_metric": -0.004770115756966288,
       "applied": false,
       "research_only": true
     },
@@ -1279,10 +1264,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 946,
+      "sample_count": 929,
       "changed": true,
-      "baseline_metric": -0.005322942702543145,
-      "selected_metric": -0.004607614242507062,
+      "baseline_metric": -0.0057547131221875,
+      "selected_metric": -0.005029380068304755,
       "applied": false,
       "research_only": true
     },
@@ -1294,10 +1279,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 963,
+      "sample_count": 946,
       "changed": true,
-      "baseline_metric": -0.005501428555992544,
-      "selected_metric": -0.004824092226560385,
+      "baseline_metric": -0.00592970539541352,
+      "selected_metric": -0.0052430264959202255,
       "applied": false,
       "research_only": true
     },
@@ -1309,10 +1294,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 970,
+      "sample_count": 953,
       "changed": true,
-      "baseline_metric": -0.005593217915258717,
-      "selected_metric": -0.004924973348637729,
+      "baseline_metric": -0.006016916693725206,
+      "selected_metric": -0.005339580364293045,
       "applied": false,
       "research_only": true
     },
@@ -1324,10 +1309,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 988,
+      "sample_count": 971,
       "changed": true,
-      "baseline_metric": -0.005355301863100087,
-      "selected_metric": -0.004523162664885116,
+      "baseline_metric": -0.005770119905585031,
+      "selected_metric": -0.0049268110537027425,
       "applied": false,
       "research_only": true
     },
@@ -1339,10 +1324,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1001,
+      "sample_count": 984,
       "changed": true,
-      "baseline_metric": -0.005348423733639796,
-      "selected_metric": -0.004531957480319161,
+      "baseline_metric": -0.0057576563963638765,
+      "selected_metric": -0.0049303760204827,
       "applied": false,
       "research_only": true
     },
@@ -1354,10 +1339,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1016,
+      "sample_count": 999,
       "changed": true,
-      "baseline_metric": -0.005811960511935178,
-      "selected_metric": -0.005006029307044486,
+      "baseline_metric": -0.006221903032379144,
+      "selected_metric": -0.005405436779058506,
       "applied": false,
       "research_only": true
     },
@@ -1369,10 +1354,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1022,
+      "sample_count": 1005,
       "changed": true,
-      "baseline_metric": -0.005818681494420408,
-      "selected_metric": -0.005023016929082464,
+      "baseline_metric": -0.006223421156310068,
+      "selected_metric": -0.005417489951419373,
       "applied": false,
       "research_only": true
     },
@@ -1384,10 +1369,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1027,
+      "sample_count": 1010,
       "changed": true,
-      "baseline_metric": -0.006120663150924154,
-      "selected_metric": -0.005436155259213721,
+      "baseline_metric": -0.006524093793636925,
+      "selected_metric": -0.005830866056172214,
       "applied": false,
       "research_only": true
     },
@@ -1399,10 +1384,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1040,
+      "sample_count": 1023,
       "changed": true,
-      "baseline_metric": -0.005979605587260717,
-      "selected_metric": -0.005303600899174015,
+      "baseline_metric": -0.0063761873217171834,
+      "selected_metric": -0.005691679430006745,
       "applied": false,
       "research_only": true
     },
@@ -1414,10 +1399,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1051,
+      "sample_count": 1034,
       "changed": true,
-      "baseline_metric": -0.005748558173462973,
-      "selected_metric": -0.0049239431546782295,
+      "baseline_metric": -0.006137343272537399,
+      "selected_metric": -0.005302484588923027,
       "applied": false,
       "research_only": true
     },
@@ -1429,10 +1414,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1065,
+      "sample_count": 1048,
       "changed": true,
-      "baseline_metric": -0.0056205452439421965,
-      "selected_metric": -0.004912846234696654,
+      "baseline_metric": -0.00600298926291116,
+      "selected_metric": -0.005286606830239288,
       "applied": false,
       "research_only": true
     },
@@ -1444,10 +1429,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1078,
+      "sample_count": 1061,
       "changed": true,
-      "baseline_metric": -0.005735742856788495,
-      "selected_metric": -0.0050365192847794255,
+      "baseline_metric": -0.006114947525380213,
+      "selected_metric": -0.005407248516134667,
       "applied": false,
       "research_only": true
     },
@@ -1459,10 +1444,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1097,
+      "sample_count": 1080,
       "changed": true,
-      "baseline_metric": -0.005877998581012479,
-      "selected_metric": -0.005234942739622898,
+      "baseline_metric": -0.006254365537695602,
+      "selected_metric": -0.005603608428744466,
       "applied": false,
       "research_only": true
     },
@@ -1474,10 +1459,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1107,
+      "sample_count": 1090,
       "changed": true,
-      "baseline_metric": -0.006255271905741586,
-      "selected_metric": -0.005619737185303931,
+      "baseline_metric": -0.006631649588673774,
+      "selected_metric": -0.00598859374728419,
       "applied": false,
       "research_only": true
     },
@@ -1489,10 +1474,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1119,
+      "sample_count": 1102,
       "changed": true,
-      "baseline_metric": -0.0061337102536291885,
-      "selected_metric": -0.005452235636466141,
+      "baseline_metric": -0.0065042640846895115,
+      "selected_metric": -0.005814819004167827,
       "applied": false,
       "research_only": true
     },
@@ -1504,10 +1489,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1130,
+      "sample_count": 1113,
       "changed": true,
-      "baseline_metric": -0.006115467033477952,
-      "selected_metric": -0.00544393479650012,
+      "baseline_metric": -0.006481526100940453,
+      "selected_metric": -0.0058022304855004465,
       "applied": false,
       "research_only": true
     },
@@ -1519,10 +1504,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1139,
+      "sample_count": 1122,
       "changed": true,
-      "baseline_metric": -0.006232933530251983,
-      "selected_metric": -0.0055652168173478895,
+      "baseline_metric": -0.006598238999588539,
+      "selected_metric": -0.005922847381938419,
       "applied": false,
       "research_only": true
     },
@@ -1534,10 +1519,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1140,
+      "sample_count": 1123,
       "changed": true,
-      "baseline_metric": -0.0064780152792379905,
-      "selected_metric": -0.005814070977141264,
+      "baseline_metric": -0.006844034223023892,
+      "selected_metric": -0.006172501986046057,
       "applied": false,
       "research_only": true
     },
@@ -1549,10 +1534,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1152,
+      "sample_count": 1135,
       "changed": true,
-      "baseline_metric": -0.006534184251853848,
-      "selected_metric": -0.005877658321847587,
+      "baseline_metric": -0.006896702066022008,
+      "selected_metric": -0.006232757763925279,
       "applied": false,
       "research_only": true
     },
@@ -1564,10 +1549,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1164,
+      "sample_count": 1147,
       "changed": true,
-      "baseline_metric": -0.006402569639064876,
-      "selected_metric": -0.005894518857701481,
+      "baseline_metric": -0.006759566420529605,
+      "selected_metric": -0.0062458390941230405,
       "applied": false,
       "research_only": true
     },
@@ -1579,10 +1564,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1171,
+      "sample_count": 1154,
       "changed": true,
-      "baseline_metric": -0.00617588341441769,
-      "selected_metric": -0.005673385100610179,
+      "baseline_metric": -0.006526430659903282,
+      "selected_metric": -0.006018379878539883,
       "applied": false,
       "research_only": true
     },
@@ -1594,10 +1579,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1182,
+      "sample_count": 1165,
       "changed": true,
-      "baseline_metric": -0.00623419941007195,
-      "selected_metric": -0.005547497561100877,
+      "baseline_metric": -0.006581552871406379,
+      "selected_metric": -0.005887346084195183,
       "applied": false,
       "research_only": true
     },
@@ -1609,10 +1594,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1197,
+      "sample_count": 1180,
       "changed": true,
-      "baseline_metric": -0.006057935845018994,
-      "selected_metric": -0.005292928154427655,
+      "baseline_metric": -0.006399628581743831,
+      "selected_metric": -0.005626350537740691,
       "applied": false,
       "research_only": true
     },
@@ -1624,10 +1609,10 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1208,
+      "sample_count": 1191,
       "changed": true,
-      "baseline_metric": -0.006354480828112873,
-      "selected_metric": -0.00567475364745249,
+      "baseline_metric": -0.0066956907011625115,
+      "selected_metric": -0.006008693711083299,
       "applied": false,
       "research_only": true
     },
@@ -1639,10 +1624,25 @@
         "institutional_lots": 0.25,
         "volume_rank": 0.1
       },
-      "sample_count": 1223,
+      "sample_count": 1206,
       "changed": true,
-      "baseline_metric": -0.006207304765421052,
-      "selected_metric": -0.005698090877219477,
+      "baseline_metric": -0.00654334653333057,
+      "selected_metric": -0.006028744138375537,
+      "applied": false,
+      "research_only": true
+    },
+    {
+      "signal_date": "2026-12-07",
+      "weights": {
+        "volume_growth_pct": 0.25,
+        "ma5_distance_pct": 0.2,
+        "institutional_lots": 0.45,
+        "volume_rank": 0.1
+      },
+      "sample_count": 1217,
+      "changed": true,
+      "baseline_metric": -0.006508564586228742,
+      "selected_metric": -0.006207618524498815,
       "applied": false,
       "research_only": true
     }
@@ -1650,15 +1650,15 @@
   "optimization": {
     "source": "walk_forward_backtest_100d",
     "minimum_samples": 30,
-    "sample_count": 1247,
+    "sample_count": 1241,
     "changed": false,
     "research_changed": true,
     "approved": false,
     "cost_validated": false,
     "research_only": true,
     "period": {
-      "from": "2026-07-13",
-      "to": "2026-12-07"
+      "from": "2026-07-14",
+      "to": "2026-12-08"
     },
     "old_weights": {
       "volume_growth_pct": 0.35,
@@ -1674,36 +1674,36 @@
     },
     "research_weights": {
       "volume_growth_pct": 0.25,
-      "ma5_distance_pct": 0.4,
-      "institutional_lots": 0.25,
+      "ma5_distance_pct": 0.2,
+      "institutional_lots": 0.45,
       "volume_rank": 0.1
     },
     "metrics": {
-      "baseline": -0.006025376918244567,
-      "selected": -0.005790948398867215
+      "baseline": -0.00660154859556373,
+      "selected": -0.006292985797577413
     },
-    "updated_at": "2026-12-07T21:51:08+00:00"
+    "updated_at": "2026-12-08T08:31:40+00:00"
   },
   "cost_rate": 0.0,
   "cost_assumption": "gross 未扣成本；standard 每筆已成交扣雙邊總成本 0.435%；stress 扣 0.535%；未觸發不扣成本；未另計固定滑價、借券費與融券限制",
-  "completed_at": "2026-12-07T21:51:08+00:00",
+  "completed_at": "2026-12-08T08:31:40+00:00",
   "data_collection": {
     "complete_trading_days": 106,
-    "latest_complete_date": "2026-12-07",
+    "latest_complete_date": "2026-12-08",
     "network_requests": 16,
     "cache_hits": 432
   },
   "portfolio_standard": {
     "initial_capital": 1000000.0,
-    "final_capital": 459099.6180000004,
-    "total_return": -0.5409003819999996,
-    "net_return": -0.5409003819999996,
-    "max_drawdown": -0.5454467706128179,
+    "final_capital": 449035.64450000017,
+    "total_return": -0.5509643554999999,
+    "net_return": -0.5509643554999999,
+    "max_drawdown": -0.5509643554999999,
     "peak_positions": 1,
     "open_positions": 0,
-    "gross_pnl": -292360.00000000006,
-    "net_pnl": -540900.382,
-    "costs": 248540.38199999993,
+    "gross_pnl": -306740.0,
+    "net_pnl": -550964.3554999998,
+    "costs": 244224.3554999999,
     "realized_only_equity": true,
     "model": {
       "risk_per_trade": 0.005,
@@ -1720,22 +1720,22 @@
       "by_direction": {
         "long": {
           "peak_notional": 197000.0,
-          "realized_trades": 332,
-          "gross_pnl": -132550.00000000012,
-          "net_pnl": -267449.80750000017
+          "realized_trades": 327,
+          "gross_pnl": -132450.00000000012,
+          "net_pnl": -264759.16500000015
         },
         "short": {
           "peak_notional": 198600.0,
           "realized_trades": 252,
-          "gross_pnl": -159810.00000000003,
-          "net_pnl": -273450.57449999993
+          "gross_pnl": -174290.00000000003,
+          "net_pnl": -286205.19049999985
         }
       }
     },
     "borrow_fees_included": false,
     "short_availability_mode": "assumed_available",
-    "realized_trade_count": 584,
-    "skipped_count": 663,
+    "realized_trade_count": 579,
+    "skipped_count": 662,
     "equity_curve_points": 100
   },
   "costs": {
@@ -1745,135 +1745,135 @@
   },
   "metrics_scenarios": {
     "gross": {
-      "signals": 1648,
-      "trades": 1247,
-      "triggered": 1247,
-      "untriggered": 401,
+      "signals": 1640,
+      "trades": 1241,
+      "triggered": 1241,
+      "untriggered": 399,
       "unresolved": 0,
-      "win_rate": 0.404971932638332,
-      "average_return": -0.005019860112132323,
-      "median_return": -0.009950248756218869,
-      "cumulative_return": -0.435041819197469,
-      "max_drawdown": -0.44500606839359425,
-      "profit_factor": 0.7028333745462598,
+      "win_rate": 0.40128928283642223,
+      "average_return": -0.005226804998067065,
+      "median_return": -0.010309278350515464,
+      "cumulative_return": -0.44436030371641133,
+      "max_drawdown": -0.44500606839359413,
+      "profit_factor": 0.6915430300297079,
       "signal_days": 100,
       "long": {
-        "signals": 910,
-        "trades": 713,
-        "triggered": 713,
-        "untriggered": 197,
+        "signals": 902,
+        "trades": 708,
+        "triggered": 708,
+        "untriggered": 194,
         "unresolved": 0,
-        "win_rate": 0.40252454417952316,
-        "average_return": -0.005347173860231995,
-        "median_return": -0.012804097311139566,
-        "cumulative_return": -0.4948081402353892,
-        "max_drawdown": -0.4948081402353892,
-        "profit_factor": 0.7129473492244928
+        "win_rate": 0.4025423728813559,
+        "average_return": -0.005343862024411837,
+        "median_return": -0.012812305065826193,
+        "cumulative_return": -0.5045823936444804,
+        "max_drawdown": -0.5065514264372202,
+        "profit_factor": 0.7128906132823278
       },
       "short": {
         "signals": 738,
-        "trades": 534,
-        "triggered": 534,
-        "untriggered": 204,
+        "trades": 533,
+        "triggered": 533,
+        "untriggered": 205,
         "unresolved": 0,
-        "win_rate": 0.40823970037453183,
-        "average_return": -0.004582828834238943,
-        "median_return": -0.0062435031185030885,
-        "cumulative_return": -0.49306790222463603,
-        "max_drawdown": -0.5276714641065543,
-        "profit_factor": 0.685574309535727
+        "win_rate": 0.399624765478424,
+        "average_return": -0.005071314614104414,
+        "median_return": -0.006459948320413436,
+        "cumulative_return": -0.5059614929568428,
+        "max_drawdown": -0.5276714641065541,
+        "profit_factor": 0.6557115719542524
       }
     },
     "standard": {
-      "signals": 1648,
-      "trades": 1247,
-      "triggered": 1247,
-      "untriggered": 401,
+      "signals": 1640,
+      "trades": 1241,
+      "triggered": 1241,
+      "untriggered": 399,
       "unresolved": 0,
-      "win_rate": 0.3696872493985565,
-      "average_return": -0.009369860112132335,
-      "median_return": -0.014300248756218869,
-      "cumulative_return": -0.6356023813687146,
-      "max_drawdown": -0.6389224740962676,
-      "profit_factor": 0.5203672603716012,
+      "win_rate": 0.36583400483481066,
+      "average_return": -0.00957680499806708,
+      "median_return": -0.014659278350515463,
+      "cumulative_return": -0.6416388649734694,
+      "max_drawdown": -0.6416388649734694,
+      "profit_factor": 0.5114964060496783,
       "signal_days": 100,
       "long": {
-        "signals": 910,
-        "trades": 713,
-        "triggered": 713,
-        "untriggered": 197,
+        "signals": 902,
+        "trades": 708,
+        "triggered": 708,
+        "untriggered": 194,
         "unresolved": 0,
-        "win_rate": 0.38288920056100983,
-        "average_return": -0.009697173860231991,
-        "median_return": -0.017154097311139566,
-        "cumulative_return": -0.6714701464221341,
-        "max_drawdown": -0.6714701464221341,
-        "profit_factor": 0.5438212320390237
+        "win_rate": 0.3827683615819209,
+        "average_return": -0.00969386202441183,
+        "median_return": -0.017162305065826194,
+        "cumulative_return": -0.6778545636919,
+        "max_drawdown": -0.6778545636919,
+        "profit_factor": 0.5436533369763208
       },
       "short": {
         "signals": 738,
-        "trades": 534,
-        "triggered": 534,
-        "untriggered": 204,
+        "trades": 533,
+        "triggered": 533,
+        "untriggered": 205,
         "unresolved": 0,
-        "win_rate": 0.352059925093633,
-        "average_return": -0.008932828834238937,
-        "median_return": -0.01059350311850309,
-        "cumulative_return": -0.6688928020632541,
-        "max_drawdown": -0.6875285057784667,
-        "profit_factor": 0.48174580867643757
+        "win_rate": 0.3433395872420263,
+        "average_return": -0.009421314614104408,
+        "median_return": -0.010809948320413435,
+        "cumulative_return": -0.6773503684945693,
+        "max_drawdown": -0.6875285057784664,
+        "profit_factor": 0.45943458621980554
       }
     },
     "stress": {
-      "signals": 1648,
-      "trades": 1247,
-      "triggered": 1247,
-      "untriggered": 401,
+      "signals": 1640,
+      "trades": 1241,
+      "triggered": 1241,
+      "untriggered": 399,
       "unresolved": 0,
-      "win_rate": 0.35765838011226947,
-      "average_return": -0.010369860112132303,
-      "median_return": -0.015300248756218868,
-      "cumulative_return": -0.6706348035036716,
-      "max_drawdown": -0.6729849889679831,
-      "profit_factor": 0.4859137373891691,
+      "win_rate": 0.35374697824335216,
+      "average_return": -0.01057680499806705,
+      "median_return": -0.015659278350515463,
+      "cumulative_return": -0.6760963976531874,
+      "max_drawdown": -0.6760963976531874,
+      "profit_factor": 0.4775390223117888,
       "signal_days": 100,
       "long": {
-        "signals": 910,
-        "trades": 713,
-        "triggered": 713,
-        "untriggered": 197,
+        "signals": 902,
+        "trades": 708,
+        "triggered": 708,
+        "untriggered": 194,
         "unresolved": 0,
-        "win_rate": 0.37166900420757365,
-        "average_return": -0.010697173860231994,
-        "median_return": -0.018154097311139566,
-        "cumulative_return": -0.7024929396486439,
-        "max_drawdown": -0.7024929396486439,
-        "profit_factor": 0.5111002480603613
+        "win_rate": 0.3714689265536723,
+        "average_return": -0.010693862024411832,
+        "median_return": -0.018162305065826195,
+        "cumulative_return": -0.7082803741776342,
+        "max_drawdown": -0.7082803741776342,
+        "profit_factor": 0.5109181557111447
       },
       "short": {
         "signals": 738,
-        "trades": 534,
-        "triggered": 534,
-        "untriggered": 204,
+        "trades": 533,
+        "triggered": 533,
+        "untriggered": 205,
         "unresolved": 0,
-        "win_rate": 0.3389513108614232,
-        "average_return": -0.009932828834238929,
-        "median_return": -0.011593503118503087,
-        "cumulative_return": -0.6998563939952265,
+        "win_rate": 0.3302063789868668,
+        "average_return": -0.010421314614104399,
+        "median_return": -0.011809948320413436,
+        "cumulative_return": -0.7075305905910894,
         "max_drawdown": -0.7159142263088227,
-        "profit_factor": 0.44478414321811555
+        "profit_factor": 0.4239505467821584
       }
     }
   },
   "candidate_universe_summary": {
     "signal_dates": 100,
     "total_rows": 10000,
-    "eligible": 2957,
-    "selected": 1648,
+    "eligible": 2938,
+    "selected": 1640,
     "rejection_reasons": {
       "insufficient_history": 13,
-      "ma5_institutional_misaligned": 3400,
-      "volume_growth_below_20": 5672
+      "ma5_institutional_misaligned": 3417,
+      "volume_growth_below_20": 5689
     },
     "artifact": "candidate_universe_100d.csv.gz"
   }

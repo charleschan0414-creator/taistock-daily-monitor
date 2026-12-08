@@ -10,9 +10,9 @@
   "cost_validated": false,
   "activated_on": "2026-10-16",
   "minimum_forward_signal_days": 20,
-  "forward_signal_days": 19,
-  "last_observed_date": "2026-12-07",
-  "status": "forward_observation",
+  "forward_signal_days": 20,
+  "last_observed_date": "2026-12-08",
+  "status": "eligible_for_new_version",
   "forward_observation": {
     "not_holdout_reuse": true,
     "description": "Counts new unique live signal dates after activation regardless of outcome."

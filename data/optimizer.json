@@ -1,15 +1,15 @@
 {
   "source": "walk_forward_backtest_100d",
   "minimum_samples": 30,
-  "sample_count": 1247,
+  "sample_count": 1241,
   "changed": false,
   "research_changed": true,
   "approved": false,
   "cost_validated": false,
   "research_only": true,
   "period": {
-    "from": "2026-07-13",
-    "to": "2026-12-07"
+    "from": "2026-07-14",
+    "to": "2026-12-08"
   },
   "old_weights": {
     "volume_growth_pct": 0.35,
@@ -25,13 +25,13 @@
   },
   "research_weights": {
     "volume_growth_pct": 0.25,
-    "ma5_distance_pct": 0.4,
-    "institutional_lots": 0.25,
+    "ma5_distance_pct": 0.2,
+    "institutional_lots": 0.45,
     "volume_rank": 0.1
   },
   "metrics": {
-    "baseline": -0.006025376918244567,
-    "selected": -0.005790948398867215
+    "baseline": -0.00660154859556373,
+    "selected": -0.006292985797577413
   },
-  "updated_at": "2026-12-07T21:51:08+00:00"
+  "updated_at": "2026-12-08T08:31:40+00:00"
 }
