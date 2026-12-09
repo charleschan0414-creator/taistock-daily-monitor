@@ -1,6 +1,6 @@
 {
-  "started_at": "2026-12-08T16:30:54+08:00",
-  "completed_at": "2026-12-08T16:31:59+08:00",
+  "started_at": "2026-12-09T15:52:46+08:00",
+  "completed_at": "2026-12-09T15:53:44+08:00",
   "status": "success",
   "data_date": "2026-12-08",
   "strategy_campaign": {
@@ -676,7 +676,7 @@
   },
   "health": {
     "overall": "ok",
-    "generated_at": "2026-12-08T16:31:59+08:00",
+    "generated_at": "2026-12-09T15:53:44+08:00",
     "sources": {
       "daily_status": {
         "status": "ok",
@@ -708,7 +708,7 @@
     "market_session": null,
     "pipeline": {
       "status": "success",
-      "completed_at": "2026-12-08T16:31:59+08:00",
+      "completed_at": "2026-12-09T15:53:44+08:00",
       "data_date": "2026-12-08",
       "freshness": "fresh"
     },
@@ -730,7 +730,7 @@
       "remaining": 48
     },
     "desktop_version": "2026.12.03.1",
-    "next_update": "2026-12-09T06:30:00+08:00",
+    "next_update": "2026-12-10T06:30:00+08:00",
     "recent_error": null
   }
 }

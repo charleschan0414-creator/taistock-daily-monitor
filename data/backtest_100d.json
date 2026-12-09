@@ -55976,16 +55976,16 @@
       "baseline": -0.00660154859556373,
       "selected": -0.006292985797577413
     },
-    "updated_at": "2026-12-08T08:31:40+00:00"
+    "updated_at": "2026-12-09T07:53:21+00:00"
   },
   "cost_rate": 0.0,
   "cost_assumption": "gross 未扣成本；standard 每筆已成交扣雙邊總成本 0.435%；stress 扣 0.535%；未觸發不扣成本；未另計固定滑價、借券費與融券限制",
-  "completed_at": "2026-12-08T08:31:40+00:00",
+  "completed_at": "2026-12-09T07:53:21+00:00",
   "data_collection": {
     "complete_trading_days": 106,
     "latest_complete_date": "2026-12-08",
-    "network_requests": 16,
-    "cache_hits": 432
+    "network_requests": 12,
+    "cache_hits": 436
   },
   "candidate_universe_summary": {
     "signal_dates": 100,

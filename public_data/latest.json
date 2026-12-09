@@ -120,22 +120,34 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +40.20%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
-        "source_date": "2026-12-08",
+        "source_date": "2026-12-09",
         "eligible": true,
         "reason": "eligible",
         "source": "TPEx"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
-        "status": "stale",
-        "data_date": "2026-12-07",
-        "risk_level": "unknown",
-        "warning": false,
+        "status": "available",
+        "data_date": "2026-12-08",
+        "risk_level": "high",
+        "warning": true,
+        "summary": "HIGH｜短線觀察分點達門檻：凱基-台北；隔日勿追價，先看開盤賣壓。",
         "watched_buyers": [],
-        "watched_sellers": [],
+        "watched_sellers": [
+          {
+            "branch": "凱基-台北",
+            "buy_lots": 1677,
+            "sell_lots": 1996,
+            "net_lots": -319,
+            "share_pct": 0.78,
+            "side": "sell",
+            "turnover_share_pct": 8.93
+          }
+        ],
         "score_effect": "none",
         "filter_effect": "none",
-        "notice": "分點資料不可用或日期不一致，不據此調整排序或名單。"
+        "source": "MoneyDJ公開彙整頁（原始資訊來自市場買賣日報表）",
+        "notice": "分點為多人彙總，短線型標籤是觀察名單、非官方認定；只能提示可能賣壓，不能保證避免倒貨。"
       }
     }
   ],
@@ -256,22 +268,34 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +40.20%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
-        "source_date": "2026-12-08",
+        "source_date": "2026-12-09",
         "eligible": true,
         "reason": "eligible",
         "source": "TPEx"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
-        "status": "stale",
-        "data_date": "2026-12-07",
-        "risk_level": "unknown",
-        "warning": false,
+        "status": "available",
+        "data_date": "2026-12-08",
+        "risk_level": "high",
+        "warning": true,
+        "summary": "HIGH｜短線觀察分點達門檻：凱基-台北；隔日勿追價，先看開盤賣壓。",
         "watched_buyers": [],
-        "watched_sellers": [],
+        "watched_sellers": [
+          {
+            "branch": "凱基-台北",
+            "buy_lots": 1677,
+            "sell_lots": 1996,
+            "net_lots": -319,
+            "share_pct": 0.78,
+            "side": "sell",
+            "turnover_share_pct": 8.93
+          }
+        ],
         "score_effect": "none",
         "filter_effect": "none",
-        "notice": "分點資料不可用或日期不一致，不據此調整排序或名單。"
+        "source": "MoneyDJ公開彙整頁（原始資訊來自市場買賣日報表）",
+        "notice": "分點為多人彙總，短線型標籤是觀察名單、非官方認定；只能提示可能賣壓，不能保證避免倒貨。"
       }
     }
   ],
@@ -392,22 +416,34 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +40.20%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
-        "source_date": "2026-12-08",
+        "source_date": "2026-12-09",
         "eligible": true,
         "reason": "eligible",
         "source": "TPEx"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
-        "status": "stale",
-        "data_date": "2026-12-07",
-        "risk_level": "unknown",
-        "warning": false,
+        "status": "available",
+        "data_date": "2026-12-08",
+        "risk_level": "high",
+        "warning": true,
+        "summary": "HIGH｜短線觀察分點達門檻：凱基-台北；隔日勿追價，先看開盤賣壓。",
         "watched_buyers": [],
-        "watched_sellers": [],
+        "watched_sellers": [
+          {
+            "branch": "凱基-台北",
+            "buy_lots": 1677,
+            "sell_lots": 1996,
+            "net_lots": -319,
+            "share_pct": 0.78,
+            "side": "sell",
+            "turnover_share_pct": 8.93
+          }
+        ],
         "score_effect": "none",
         "filter_effect": "none",
-        "notice": "分點資料不可用或日期不一致，不據此調整排序或名單。"
+        "source": "MoneyDJ公開彙整頁（原始資訊來自市場買賣日報表）",
+        "notice": "分點為多人彙總，短線型標籤是觀察名單、非官方認定；只能提示可能賣壓，不能保證避免倒貨。"
       }
     }
   ],
@@ -528,22 +564,34 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走低 -11.61%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
-        "source_date": "2026-12-08",
+        "source_date": "2026-12-09",
         "eligible": true,
         "reason": "eligible",
         "source": "TPEx"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
-        "status": "stale",
-        "data_date": "2026-12-07",
-        "risk_level": "unknown",
-        "warning": false,
-        "watched_buyers": [],
+        "status": "available",
+        "data_date": "2026-12-08",
+        "risk_level": "high",
+        "warning": true,
+        "summary": "HIGH｜短線觀察分點達門檻：凱基-台北；隔日勿追價，先看開盤賣壓。",
+        "watched_buyers": [
+          {
+            "branch": "凱基-台北",
+            "buy_lots": 2024,
+            "sell_lots": 1529,
+            "net_lots": 495,
+            "share_pct": 3.13,
+            "side": "buy",
+            "turnover_share_pct": 22.47
+          }
+        ],
         "watched_sellers": [],
         "score_effect": "none",
         "filter_effect": "none",
-        "notice": "分點資料不可用或日期不一致，不據此調整排序或名單。"
+        "source": "MoneyDJ公開彙整頁（原始資訊來自市場買賣日報表）",
+        "notice": "分點為多人彙總，短線型標籤是觀察名單、非官方認定；只能提示可能賣壓，不能保證避免倒貨。"
       }
     }
   ],
@@ -664,22 +712,34 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +40.20%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
-        "source_date": "2026-12-08",
+        "source_date": "2026-12-09",
         "eligible": true,
         "reason": "eligible",
         "source": "TPEx"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
-        "status": "stale",
-        "data_date": "2026-12-07",
-        "risk_level": "unknown",
-        "warning": false,
+        "status": "available",
+        "data_date": "2026-12-08",
+        "risk_level": "high",
+        "warning": true,
+        "summary": "HIGH｜短線觀察分點達門檻：凱基-台北；隔日勿追價，先看開盤賣壓。",
         "watched_buyers": [],
-        "watched_sellers": [],
+        "watched_sellers": [
+          {
+            "branch": "凱基-台北",
+            "buy_lots": 1677,
+            "sell_lots": 1996,
+            "net_lots": -319,
+            "share_pct": 0.78,
+            "side": "sell",
+            "turnover_share_pct": 8.93
+          }
+        ],
         "score_effect": "none",
         "filter_effect": "none",
-        "notice": "分點資料不可用或日期不一致，不據此調整排序或名單。"
+        "source": "MoneyDJ公開彙整頁（原始資訊來自市場買賣日報表）",
+        "notice": "分點為多人彙總，短線型標籤是觀察名單、非官方認定；只能提示可能賣壓，不能保證避免倒貨。"
       }
     },
     {
@@ -798,22 +858,34 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走低 -11.61%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
-        "source_date": "2026-12-08",
+        "source_date": "2026-12-09",
         "eligible": true,
         "reason": "eligible",
         "source": "TPEx"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
-        "status": "stale",
-        "data_date": "2026-12-07",
-        "risk_level": "unknown",
-        "warning": false,
-        "watched_buyers": [],
+        "status": "available",
+        "data_date": "2026-12-08",
+        "risk_level": "high",
+        "warning": true,
+        "summary": "HIGH｜短線觀察分點達門檻：凱基-台北；隔日勿追價，先看開盤賣壓。",
+        "watched_buyers": [
+          {
+            "branch": "凱基-台北",
+            "buy_lots": 2024,
+            "sell_lots": 1529,
+            "net_lots": 495,
+            "share_pct": 3.13,
+            "side": "buy",
+            "turnover_share_pct": 22.47
+          }
+        ],
         "watched_sellers": [],
         "score_effect": "none",
         "filter_effect": "none",
-        "notice": "分點資料不可用或日期不一致，不據此調整排序或名單。"
+        "source": "MoneyDJ公開彙整頁（原始資訊來自市場買賣日報表）",
+        "notice": "分點為多人彙總，短線型標籤是觀察名單、非官方認定；只能提示可能賣壓，不能保證避免倒貨。"
       }
     }
   ],
@@ -16428,7 +16500,7 @@
       "long": true,
       "short": true
     },
-    "updated_at": "2026-12-08T08:31:41+00:00"
+    "updated_at": "2026-12-09T07:53:21+00:00"
   },
   "errors": [],
   "history_skipped": [],
@@ -16437,11 +16509,11 @@
     "https://www.twse.com.tw/rwd/zh/dayTrading/TWTB4U",
     "https://www.tpex.org.tw/openapi/v1/tpex_securities"
   ],
-  "updated_at": "2026-12-08T08:31:52+00:00",
+  "updated_at": "2026-12-09T07:53:37+00:00",
   "execution_eligibility": {
     "version": "official-day-trade-v1",
-    "source_date": "2026-12-08",
-    "execution_for_signal_date": "signal_date_only_recheck_required",
+    "source_date": "2026-12-09",
+    "execution_for_signal_date": "next_session_verified",
     "enforced": true,
     "score_effect": "none",
     "eligible_count": 2,
