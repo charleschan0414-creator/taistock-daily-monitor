@@ -8,8 +8,8 @@
   "cost_validated": false,
   "research_only": true,
   "period": {
-    "from": "2026-07-17",
-    "to": "2026-12-11"
+    "from": "2026-07-20",
+    "to": "2026-12-14"
   },
   "old_weights": {
     "volume_growth_pct": 0.35,
@@ -30,8 +30,8 @@
     "volume_rank": 0.1
   },
   "metrics": {
-    "baseline": -0.005993729362115426,
-    "selected": -0.005802186600536854
+    "baseline": -0.006312951126353037,
+    "selected": -0.005868405150364907
   },
-  "updated_at": "2026-12-11T12:17:53+00:00"
+  "updated_at": "2026-12-14T10:58:42+00:00"
 }
