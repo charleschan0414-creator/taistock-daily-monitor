@@ -1,7 +1,7 @@
 {
-  "snapshot_count": 15,
+  "snapshot_count": 16,
   "first": "2026-10-17T23:32:49+00:00",
-  "last": "2026-12-14T11:00:37+00:00",
+  "last": "2026-12-16T03:44:08+00:00",
   "first_snapshot": {
     "snapshot_id": "2026-10-18:morning_backup",
     "fetched_at": "2026-10-17T23:32:49+00:00",
@@ -9,21 +9,21 @@
     "phase": "morning_backup"
   },
   "last_snapshot": {
-    "snapshot_id": "2026-12-14:post_close",
-    "fetched_at": "2026-12-14T11:00:37+00:00",
-    "market_date": "2026-12-14",
-    "phase": "post_close"
+    "snapshot_id": "2026-12-16:morning_backup",
+    "fetched_at": "2026-12-16T03:44:08+00:00",
+    "market_date": "2026-12-16",
+    "phase": "morning_backup"
   },
   "bias_counts": {
     "偏多": 5,
     "中性": 0,
-    "偏空": 10
+    "偏空": 11
   },
   "latest": {
-    "snapshot_id": "2026-12-14:post_close",
-    "fetched_at": "2026-12-14T11:00:37+00:00",
-    "market_date": "2026-12-14",
-    "phase": "post_close",
+    "snapshot_id": "2026-12-16:morning_backup",
+    "fetched_at": "2026-12-16T03:44:08+00:00",
+    "market_date": "2026-12-16",
+    "phase": "morning_backup",
     "scenario": {
       "bias": "偏空",
       "positive": 1,
@@ -32,34 +32,34 @@
     },
     "products": {
       "TX": {
-        "price": 37115.0,
-        "updown": 11.0,
-        "change_pct": 0.029646399310047433,
-        "volume": 10082
+        "price": 35788.0,
+        "updown": -196.0,
+        "change_pct": -0.5446865273454868,
+        "volume": 31316
       },
       "ZEF": {
-        "price": 2302.2,
-        "updown": 15.25,
-        "change_pct": 0.6668269966549335,
-        "volume": 28
+        "price": 2213.7,
+        "updown": -10.4,
+        "change_pct": -0.46760487388157007,
+        "volume": 97
       },
       "CDF": {
-        "price": 2053.0,
-        "updown": 3.0,
-        "change_pct": 0.14634146341463414,
-        "volume": 213
+        "price": 1990.0,
+        "updown": -9.0,
+        "change_pct": -0.4502251125562781,
+        "volume": 1731
       },
       "UNF": {
-        "price": 26315.0,
-        "updown": -50.0,
-        "change_pct": -0.18964536317087047,
-        "volume": 71
+        "price": 25702.0,
+        "updown": -446.0,
+        "change_pct": -1.7056753862628116,
+        "volume": 161
       },
       "SXF": {
-        "price": 9099.5,
-        "updown": -13.5,
-        "change_pct": -0.14814001975200264,
-        "volume": 3
+        "price": 8921.0,
+        "updown": 28.0,
+        "change_pct": 0.3148543798493197,
+        "volume": 19
       }
     }
   },
