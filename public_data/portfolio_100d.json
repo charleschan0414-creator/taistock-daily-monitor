@@ -1,238 +1,10 @@
 {
   "initial_capital": 1000000.0,
-  "final_capital": 441978.8204999997,
-  "total_return": -0.5580211795000003,
-  "net_return": -0.5580211795000003,
-  "max_drawdown": -0.5580211795000003,
+  "final_capital": 439585.14950000006,
+  "total_return": -0.5604148505,
+  "net_return": -0.5604148505,
+  "max_drawdown": -0.5604148505,
   "realized_trades": [
-    {
-      "signal_date": "2026-07-23",
-      "code": "1301",
-      "name": "台塑",
-      "direction": "long",
-      "entry_trigger": 66.9,
-      "stop_loss": 64.8,
-      "target1": 70.1,
-      "target2": 71.1,
-      "score": 74.03,
-      "volume_growth_pct": 166.31,
-      "ma5_distance_pct": 4.71,
-      "institutional_abs_lots": 28876.08,
-      "volume_rank": 3,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 66.9,
-      "exit": 64.8,
-      "exit_date": "2026-07-24",
-      "exit_reason": "stop",
-      "return": -0.03139013452914811,
-      "mfe": 0.0014947683109117235,
-      "mae": -0.07174887892376687,
-      "trade_date": "2026-07-24",
-      "gross_return": -0.03139013452914811,
-      "shares": 2000,
-      "notional": 133800.0,
-      "gross_pnl": -4200.000000000017,
-      "cost": 582.03,
-      "net_pnl": -4782.030000000017
-    },
-    {
-      "signal_date": "2026-07-23",
-      "code": "1312",
-      "name": "國喬",
-      "direction": "long",
-      "entry_trigger": 14.05,
-      "stop_loss": 13.65,
-      "target1": 14.65,
-      "target2": 14.85,
-      "score": 68.68,
-      "volume_growth_pct": 294.9,
-      "ma5_distance_pct": 4.81,
-      "institutional_abs_lots": 2480.85,
-      "volume_rank": 18,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 14.1,
-      "exit": 13.65,
-      "exit_date": "2026-07-24",
-      "exit_reason": "stop",
-      "return": -0.031914893617021226,
-      "mfe": 0.0,
-      "mae": -0.07092198581560284,
-      "trade_date": "2026-07-24",
-      "gross_return": -0.031914893617021226,
-      "shares": 11000,
-      "notional": 155100.0,
-      "gross_pnl": -4949.999999999992,
-      "cost": 674.685,
-      "net_pnl": -5624.684999999992
-    },
-    {
-      "signal_date": "2026-07-23",
-      "code": "1326",
-      "name": "台化",
-      "direction": "long",
-      "entry_trigger": 72.4,
-      "stop_loss": 69.8,
-      "target1": 76.3,
-      "target2": 77.6,
-      "score": 63.16,
-      "volume_growth_pct": 70.57,
-      "ma5_distance_pct": 5.07,
-      "institutional_abs_lots": 20519.19,
-      "volume_rank": 4,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 72.4,
-      "exit": 69.8,
-      "exit_date": "2026-07-24",
-      "exit_reason": "stop",
-      "return": -0.03591160220994487,
-      "mfe": 0.0027624309392263622,
-      "mae": -0.07734806629834265,
-      "trade_date": "2026-07-24",
-      "gross_return": -0.03591160220994487,
-      "shares": 1000,
-      "notional": 72400.0,
-      "gross_pnl": -2600.0000000000086,
-      "cost": 314.94,
-      "net_pnl": -2914.9400000000087
-    },
-    {
-      "signal_date": "2026-07-23",
-      "code": "2002",
-      "name": "中鋼",
-      "direction": "long",
-      "entry_trigger": 19.15,
-      "stop_loss": 18.85,
-      "target1": 19.6,
-      "target2": 19.75,
-      "score": 55.34,
-      "volume_growth_pct": 91.94,
-      "ma5_distance_pct": 1.65,
-      "institutional_abs_lots": 46294.85,
-      "volume_rank": 13,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 19.15,
-      "exit": 19.15,
-      "exit_date": "2026-07-24",
-      "exit_reason": "forced_close",
-      "return": 0.0,
-      "mfe": 0.010443864229765162,
-      "mae": -0.013054830287206267,
-      "trade_date": "2026-07-24",
-      "gross_return": 0.0,
-      "shares": 10000,
-      "notional": 191500.0,
-      "gross_pnl": 0.0,
-      "cost": 833.025,
-      "net_pnl": -833.025
-    },
-    {
-      "signal_date": "2026-07-23",
-      "code": "1309",
-      "name": "台達化",
-      "direction": "long",
-      "entry_trigger": 15.5,
-      "stop_loss": 15.25,
-      "target1": 15.9,
-      "target2": 16.0,
-      "score": 51.66,
-      "volume_growth_pct": 460.04,
-      "ma5_distance_pct": 4.41,
-      "institutional_abs_lots": 485.71,
-      "volume_rank": 69,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 15.9,
-      "exit": 15.25,
-      "exit_date": "2026-07-24",
-      "exit_reason": "stop",
-      "return": -0.04088050314465411,
-      "mfe": 0.0031446540880502474,
-      "mae": -0.06918238993710689,
-      "trade_date": "2026-07-24",
-      "gross_return": -0.04088050314465411,
-      "shares": 7000,
-      "notional": 111300.0,
-      "gross_pnl": -4550.000000000003,
-      "cost": 484.155,
-      "net_pnl": -5034.1550000000025
-    },
-    {
-      "signal_date": "2026-07-23",
-      "code": "1314",
-      "name": "中石化",
-      "direction": "short",
-      "entry_trigger": 8.36,
-      "stop_loss": 8.5,
-      "target1": 8.15,
-      "target2": 8.08,
-      "score": 37.3,
-      "volume_growth_pct": 21.23,
-      "ma5_distance_pct": 0.36,
-      "institutional_abs_lots": 5177.14,
-      "volume_rank": 28,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 8.35,
-      "exit": 8.27,
-      "exit_date": "2026-07-24",
-      "exit_reason": "forced_close",
-      "return": 0.009580838323353302,
-      "mfe": 0.01796407185628747,
-      "mae": -0.005988023952095894,
-      "trade_date": "2026-07-24",
-      "gross_return": 0.009580838323353302,
-      "shares": 23000,
-      "notional": 192050.0,
-      "gross_pnl": 1840.0000000000016,
-      "cost": 835.4174999999999,
-      "net_pnl": 1004.5825000000017
-    },
     {
       "signal_date": "2026-07-24",
       "code": "6770",
@@ -607,11 +379,11 @@
       "mae": -0.014285714285714344,
       "trade_date": "2026-07-28",
       "gross_return": -0.014285714285714344,
-      "shares": 7000,
-      "notional": 171500.0,
-      "gross_pnl": -2450.00000000001,
-      "cost": 746.025,
-      "net_pnl": -3196.02500000001
+      "shares": 8000,
+      "notional": 196000.0,
+      "gross_pnl": -2800.0000000000114,
+      "cost": 852.5999999999999,
+      "net_pnl": -3652.6000000000113
     },
     {
       "signal_date": "2026-07-27",
@@ -1101,11 +873,11 @@
       "mae": -0.027343749999999997,
       "trade_date": "2026-07-29",
       "gross_return": -0.027343749999999997,
-      "shares": 22000,
-      "notional": 168960.0,
-      "gross_pnl": -4619.999999999999,
-      "cost": 734.976,
-      "net_pnl": -5354.975999999999
+      "shares": 23000,
+      "notional": 176640.0,
+      "gross_pnl": -4829.999999999999,
+      "cost": 768.3839999999999,
+      "net_pnl": -5598.383999999999
     },
     {
       "signal_date": "2026-07-28",
@@ -1139,11 +911,11 @@
       "mae": -0.04363001745200698,
       "trade_date": "2026-07-29",
       "gross_return": -0.027923211169284493,
-      "shares": 2000,
-      "notional": 114600.0,
-      "gross_pnl": -3200.0000000000027,
-      "cost": 498.51,
-      "net_pnl": -3698.510000000003
+      "shares": 3000,
+      "notional": 171900.0,
+      "gross_pnl": -4800.000000000005,
+      "cost": 747.765,
+      "net_pnl": -5547.765000000005
     },
     {
       "signal_date": "2026-07-28",
@@ -2241,11 +2013,11 @@
       "mae": -0.022988505747126416,
       "trade_date": "2026-08-06",
       "gross_return": -0.021346469622331644,
-      "shares": 5000,
-      "notional": 152250.0,
-      "gross_pnl": -3249.9999999999927,
-      "cost": 662.2874999999999,
-      "net_pnl": -3912.2874999999926
+      "shares": 6000,
+      "notional": 182700.0,
+      "gross_pnl": -3899.9999999999914,
+      "cost": 794.7449999999999,
+      "net_pnl": -4694.744999999992
     },
     {
       "signal_date": "2026-08-06",
@@ -2659,11 +2431,11 @@
       "mae": -0.03515625000000004,
       "trade_date": "2026-08-11",
       "gross_return": -0.002604166666666704,
-      "shares": 2000,
-      "notional": 76800.0,
-      "gross_pnl": -200.00000000000284,
-      "cost": 334.08,
-      "net_pnl": -534.0800000000029
+      "shares": 3000,
+      "notional": 115200.0,
+      "gross_pnl": -300.00000000000426,
+      "cost": 501.11999999999995,
+      "net_pnl": -801.1200000000042
     },
     {
       "signal_date": "2026-08-10",
@@ -2963,11 +2735,11 @@
       "mae": -0.027472527472527472,
       "trade_date": "2026-08-11",
       "gross_return": -0.024725274725274686,
-      "shares": 6000,
-      "notional": 109200.0,
-      "gross_pnl": -2699.999999999996,
-      "cost": 475.02,
-      "net_pnl": -3175.019999999996
+      "shares": 7000,
+      "notional": 127400.0,
+      "gross_pnl": -3149.999999999995,
+      "cost": 554.1899999999999,
+      "net_pnl": -3704.189999999995
     },
     {
       "signal_date": "2026-08-10",
@@ -3913,11 +3685,11 @@
       "mae": -0.01256281407035176,
       "trade_date": "2026-08-14",
       "gross_return": 0.0,
-      "shares": 7000,
-      "notional": 139300.0,
+      "shares": 8000,
+      "notional": 159200.0,
       "gross_pnl": 0.0,
-      "cost": 605.9549999999999,
-      "net_pnl": -605.9549999999999
+      "cost": 692.52,
+      "net_pnl": -692.52
     },
     {
       "signal_date": "2026-08-13",
@@ -3951,11 +3723,11 @@
       "mae": -0.035519125683060225,
       "trade_date": "2026-08-14",
       "gross_return": -0.030054644808743206,
-      "shares": 7000,
-      "notional": 128100.0,
-      "gross_pnl": -3850.000000000005,
-      "cost": 557.235,
-      "net_pnl": -4407.235000000005
+      "shares": 8000,
+      "notional": 146400.0,
+      "gross_pnl": -4400.0000000000055,
+      "cost": 636.8399999999999,
+      "net_pnl": -5036.840000000006
     },
     {
       "signal_date": "2026-08-13",
@@ -4065,11 +3837,11 @@
       "mae": -0.06185567010309269,
       "trade_date": "2026-08-17",
       "gross_return": -0.05040091638029773,
-      "shares": 1000,
-      "notional": 43650.0,
-      "gross_pnl": -2199.999999999996,
-      "cost": 189.8775,
-      "net_pnl": -2389.877499999996
+      "shares": 2000,
+      "notional": 87300.0,
+      "gross_pnl": -4399.999999999992,
+      "cost": 379.755,
+      "net_pnl": -4779.754999999992
     },
     {
       "signal_date": "2026-08-14",
@@ -4179,11 +3951,11 @@
       "mae": -0.03661327231121285,
       "trade_date": "2026-08-17",
       "gross_return": -0.02517162471395888,
-      "shares": 19000,
-      "notional": 166060.0,
-      "gross_pnl": -4180.000000000012,
-      "cost": 722.361,
-      "net_pnl": -4902.361000000012
+      "shares": 20000,
+      "notional": 174800.0,
+      "gross_pnl": -4400.000000000013,
+      "cost": 760.38,
+      "net_pnl": -5160.380000000013
     },
     {
       "signal_date": "2026-08-14",
@@ -4369,11 +4141,11 @@
       "mae": -0.06779661016949158,
       "trade_date": "2026-08-18",
       "gross_return": -0.03389830508474579,
-      "shares": 10000,
-      "notional": 118000.0,
-      "gross_pnl": -4000.0000000000036,
-      "cost": 513.3,
-      "net_pnl": -4513.300000000004
+      "shares": 11000,
+      "notional": 129800.00000000001,
+      "gross_pnl": -4400.000000000004,
+      "cost": 564.63,
+      "net_pnl": -4964.630000000004
     },
     {
       "signal_date": "2026-08-17",
@@ -8245,11 +8017,11 @@
       "mae": -0.027888446215139553,
       "trade_date": "2026-09-08",
       "gross_return": -0.015936254980079764,
-      "shares": 2000,
-      "notional": 100400.0,
-      "gross_pnl": -1600.0000000000086,
-      "cost": 436.73999999999995,
-      "net_pnl": -2036.7400000000086
+      "shares": 3000,
+      "notional": 150600.0,
+      "gross_pnl": -2400.0000000000127,
+      "cost": 655.1099999999999,
+      "net_pnl": -3055.1100000000124
     },
     {
       "signal_date": "2026-09-07",
@@ -10563,11 +10335,11 @@
       "mae": -0.04936014625228524,
       "trade_date": "2026-09-22",
       "gross_return": -0.04387568555758694,
-      "shares": 2000,
-      "notional": 54700.0,
-      "gross_pnl": -2400.0000000000055,
-      "cost": 237.945,
-      "net_pnl": -2637.9450000000056
+      "shares": 3000,
+      "notional": 82050.0,
+      "gross_pnl": -3600.0000000000086,
+      "cost": 356.91749999999996,
+      "net_pnl": -3956.9175000000087
     },
     {
       "signal_date": "2026-09-21",
@@ -11513,11 +11285,11 @@
       "mae": -0.015602836879432544,
       "trade_date": "2026-09-30",
       "gross_return": -0.015602836879432544,
-      "shares": 3000,
-      "notional": 105750.0,
-      "gross_pnl": -1649.9999999999914,
-      "cost": 460.0125,
-      "net_pnl": -2110.012499999991
+      "shares": 4000,
+      "notional": 141000.0,
+      "gross_pnl": -2199.9999999999886,
+      "cost": 613.3499999999999,
+      "net_pnl": -2813.3499999999885
     },
     {
       "signal_date": "2026-09-30",
@@ -11817,11 +11589,11 @@
       "mae": -0.005730659025788047,
       "trade_date": "2026-10-02",
       "gross_return": 0.0,
-      "shares": 7000,
-      "notional": 122150.0,
+      "shares": 8000,
+      "notional": 139600.0,
       "gross_pnl": 0.0,
-      "cost": 531.3525,
-      "net_pnl": -531.3525
+      "cost": 607.26,
+      "net_pnl": -607.26
     },
     {
       "signal_date": "2026-10-01",
@@ -12349,11 +12121,11 @@
       "mae": -0.03999999999999994,
       "trade_date": "2026-10-06",
       "gross_return": -0.022222222222222223,
-      "shares": 11000,
-      "notional": 123750.0,
-      "gross_pnl": -2750.0,
-      "cost": 538.3125,
-      "net_pnl": -3288.3125
+      "shares": 12000,
+      "notional": 135000.0,
+      "gross_pnl": -3000.0,
+      "cost": 587.25,
+      "net_pnl": -3587.25
     },
     {
       "signal_date": "2026-10-05",
@@ -12653,11 +12425,11 @@
       "mae": -0.039800995024875656,
       "trade_date": "2026-10-08",
       "gross_return": 0.044776119402985,
-      "shares": 2000,
-      "notional": 40200.0,
-      "gross_pnl": 1799.9999999999973,
-      "cost": 174.86999999999998,
-      "net_pnl": 1625.1299999999974
+      "shares": 3000,
+      "notional": 60300.00000000001,
+      "gross_pnl": 2699.999999999996,
+      "cost": 262.305,
+      "net_pnl": 2437.694999999996
     },
     {
       "signal_date": "2026-10-07",
@@ -13147,11 +12919,11 @@
       "mae": -0.027777777777777735,
       "trade_date": "2026-10-13",
       "gross_return": -0.02469135802469127,
-      "shares": 7000,
-      "notional": 113400.0,
-      "gross_pnl": -2799.99999999999,
-      "cost": 493.28999999999996,
-      "net_pnl": -3293.28999999999
+      "shares": 8000,
+      "notional": 129600.0,
+      "gross_pnl": -3199.9999999999886,
+      "cost": 563.76,
+      "net_pnl": -3763.7599999999884
     },
     {
       "signal_date": "2026-10-12",
@@ -13185,11 +12957,11 @@
       "mae": -0.0026954177897574507,
       "trade_date": "2026-10-13",
       "gross_return": -0.0026954177897574507,
-      "shares": 6000,
-      "notional": 111300.0,
-      "gross_pnl": -300.00000000000426,
-      "cost": 484.155,
-      "net_pnl": -784.1550000000043
+      "shares": 7000,
+      "notional": 129850.0,
+      "gross_pnl": -350.000000000005,
+      "cost": 564.8475,
+      "net_pnl": -914.847500000005
     },
     {
       "signal_date": "2026-10-12",
@@ -16111,11 +15883,11 @@
       "mae": -0.1029900332225914,
       "trade_date": "2026-11-06",
       "gross_return": -0.036544850498338916,
-      "shares": 4000,
-      "notional": 60200.0,
-      "gross_pnl": -2200.0000000000027,
-      "cost": 261.87,
-      "net_pnl": -2461.8700000000026
+      "shares": 5000,
+      "notional": 75250.0,
+      "gross_pnl": -2750.0000000000036,
+      "cost": 327.3375,
+      "net_pnl": -3077.3375000000037
     },
     {
       "signal_date": "2026-11-05",
@@ -16572,6 +16344,44 @@
       "gross_pnl": -2600.0000000000086,
       "cost": 314.94,
       "net_pnl": -2914.9400000000087
+    },
+    {
+      "signal_date": "2026-11-09",
+      "code": "4904",
+      "name": "遠傳",
+      "direction": "short",
+      "entry_trigger": 105.5,
+      "stop_loss": 107.5,
+      "target1": 102.5,
+      "target2": 101.5,
+      "score": 55.47,
+      "volume_growth_pct": 61.66,
+      "ma5_distance_pct": 4.85,
+      "institutional_abs_lots": 1430.66,
+      "volume_rank": 54,
+      "weights_used": {
+        "volume_growth_pct": 0.35,
+        "ma5_distance_pct": 0.3,
+        "institutional_lots": 0.25,
+        "volume_rank": 0.1
+      },
+      "status": "settled",
+      "triggered": true,
+      "entry_date": "2026-11-10",
+      "entry": 105.5,
+      "exit": 107.5,
+      "exit_date": "2026-11-10",
+      "exit_reason": "stop",
+      "return": -0.018957345971563982,
+      "mfe": 0.009478672985781991,
+      "mae": -0.018957345971563982,
+      "trade_date": "2026-11-10",
+      "gross_return": -0.018957345971563982,
+      "shares": 1000,
+      "notional": 105500.0,
+      "gross_pnl": -2000.0,
+      "cost": 458.92499999999995,
+      "net_pnl": -2458.925
     },
     {
       "signal_date": "2026-11-09",
@@ -17137,11 +16947,11 @@
       "mae": -0.02616279069767438,
       "trade_date": "2026-11-13",
       "gross_return": -0.02034883720930241,
-      "shares": 5000,
-      "notional": 86000.0,
-      "gross_pnl": -1750.000000000007,
-      "cost": 374.09999999999997,
-      "net_pnl": -2124.100000000007
+      "shares": 6000,
+      "notional": 103200.0,
+      "gross_pnl": -2100.0000000000086,
+      "cost": 448.91999999999996,
+      "net_pnl": -2548.9200000000087
     },
     {
       "signal_date": "2026-11-13",
@@ -18467,11 +18277,11 @@
       "mae": -0.03543913713405231,
       "trade_date": "2026-11-23",
       "gross_return": -0.02465331278890603,
-      "shares": 14000,
-      "notional": 90860.0,
-      "gross_pnl": -2240.000000000002,
-      "cost": 395.241,
-      "net_pnl": -2635.241000000002
+      "shares": 15000,
+      "notional": 97350.0,
+      "gross_pnl": -2400.0000000000023,
+      "cost": 423.47249999999997,
+      "net_pnl": -2823.472500000002
     },
     {
       "signal_date": "2026-11-24",
@@ -20481,11 +20291,11 @@
       "mae": -0.0065573770491803044,
       "trade_date": "2026-12-14",
       "gross_return": 0.009836065573770515,
-      "shares": 5000,
-      "notional": 76250.0,
-      "gross_pnl": 750.0000000000018,
-      "cost": 331.6875,
-      "net_pnl": 418.3125000000018
+      "shares": 6000,
+      "notional": 91500.0,
+      "gross_pnl": 900.0000000000022,
+      "cost": 398.025,
+      "net_pnl": 501.9750000000022
     },
     {
       "signal_date": "2026-12-11",
@@ -20785,11 +20595,11 @@
       "mae": -0.006564551422319412,
       "trade_date": "2026-12-16",
       "gross_return": -0.006564551422319412,
-      "shares": 3000,
-      "notional": 68550.0,
-      "gross_pnl": -449.99999999999574,
-      "cost": 298.1925,
-      "net_pnl": -748.1924999999958
+      "shares": 4000,
+      "notional": 91400.0,
+      "gross_pnl": -599.9999999999943,
+      "cost": 397.59,
+      "net_pnl": -997.5899999999942
     },
     {
       "signal_date": "2026-12-15",
@@ -21322,213 +21132,123 @@
       "gross_pnl": -1200.0000000000064,
       "cost": 328.85999999999996,
       "net_pnl": -1528.8600000000063
+    },
+    {
+      "signal_date": "2026-12-17",
+      "code": "2332",
+      "name": "友訊",
+      "direction": "long",
+      "entry_trigger": 19.1,
+      "stop_loss": 18.55,
+      "target1": 19.95,
+      "target2": 20.2,
+      "score": 65.51,
+      "volume_growth_pct": 67.53,
+      "ma5_distance_pct": 6.22,
+      "institutional_abs_lots": 2711.81,
+      "volume_rank": 57,
+      "weights_used": {
+        "volume_growth_pct": 0.35,
+        "ma5_distance_pct": 0.3,
+        "institutional_lots": 0.25,
+        "volume_rank": 0.1
+      },
+      "status": "settled",
+      "triggered": true,
+      "entry_date": "2026-12-18",
+      "entry": 19.1,
+      "exit": 18.55,
+      "exit_date": "2026-12-18",
+      "exit_reason": "stop",
+      "return": -0.02879581151832464,
+      "mfe": 0.015706806282722363,
+      "mae": -0.047120418848167644,
+      "trade_date": "2026-12-18",
+      "gross_return": -0.02879581151832464,
+      "shares": 4000,
+      "notional": 76400.0,
+      "gross_pnl": -2200.0000000000027,
+      "cost": 332.34,
+      "net_pnl": -2532.340000000003
+    },
+    {
+      "signal_date": "2026-12-17",
+      "code": "2027",
+      "name": "大成鋼",
+      "direction": "long",
+      "entry_trigger": 47.7,
+      "stop_loss": 46.4,
+      "target1": 49.65,
+      "target2": 50.3,
+      "score": 52.79,
+      "volume_growth_pct": 54.47,
+      "ma5_distance_pct": 5.06,
+      "institutional_abs_lots": 6561.76,
+      "volume_rank": 62,
+      "weights_used": {
+        "volume_growth_pct": 0.35,
+        "ma5_distance_pct": 0.3,
+        "institutional_lots": 0.25,
+        "volume_rank": 0.1
+      },
+      "status": "settled",
+      "triggered": true,
+      "entry_date": "2026-12-18",
+      "entry": 47.7,
+      "exit": 47.15,
+      "exit_date": "2026-12-18",
+      "exit_reason": "forced_close",
+      "return": -0.011530398322851241,
+      "mfe": 0.0199161425576519,
+      "mae": -0.014675052410901526,
+      "trade_date": "2026-12-18",
+      "gross_return": -0.011530398322851241,
+      "shares": 1000,
+      "notional": 47700.0,
+      "gross_pnl": -550.0000000000043,
+      "cost": 207.49499999999998,
+      "net_pnl": -757.4950000000043
+    },
+    {
+      "signal_date": "2026-12-17",
+      "code": "6163",
+      "name": "華電網",
+      "direction": "long",
+      "entry_trigger": 42.7,
+      "stop_loss": 41.0,
+      "target1": 45.25,
+      "target2": 46.1,
+      "score": 37.57,
+      "volume_growth_pct": 33.44,
+      "ma5_distance_pct": 6.79,
+      "institutional_abs_lots": 1092.94,
+      "volume_rank": 92,
+      "weights_used": {
+        "volume_growth_pct": 0.35,
+        "ma5_distance_pct": 0.3,
+        "institutional_lots": 0.25,
+        "volume_rank": 0.1
+      },
+      "status": "settled",
+      "triggered": true,
+      "entry_date": "2026-12-18",
+      "entry": 43.1,
+      "exit": 41.0,
+      "exit_date": "2026-12-18",
+      "exit_reason": "stop",
+      "return": -0.04872389791183298,
+      "mfe": 0.01392111368909516,
+      "mae": -0.08236658932714627,
+      "trade_date": "2026-12-18",
+      "gross_return": -0.04872389791183298,
+      "shares": 1000,
+      "notional": 43100.0,
+      "gross_pnl": -2100.0000000000014,
+      "cost": 187.48499999999999,
+      "net_pnl": -2287.4850000000015
     }
   ],
   "skipped": [
-    {
-      "signal_date": "2026-07-23",
-      "code": "5483",
-      "name": "中美晶",
-      "direction": "short",
-      "entry_trigger": 210.5,
-      "stop_loss": 221.0,
-      "target1": 195.0,
-      "target2": 189.5,
-      "score": 97.1,
-      "volume_growth_pct": 59.9,
-      "ma5_distance_pct": 5.97,
-      "institutional_abs_lots": 8268.48,
-      "volume_rank": 30,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 209.0,
-      "exit": 203.5,
-      "exit_date": "2026-07-24",
-      "exit_reason": "forced_close",
-      "return": 0.02631578947368421,
-      "mfe": 0.03588516746411483,
-      "mae": -0.03110047846889952,
-      "trade_date": "2026-07-24",
-      "gross_return": 0.02631578947368421,
-      "reason": "insufficient_capital"
-    },
-    {
-      "signal_date": "2026-07-23",
-      "code": "3231",
-      "name": "緯創",
-      "direction": "long",
-      "entry_trigger": 175.0,
-      "stop_loss": 166.5,
-      "target1": 188.0,
-      "target2": 192.0,
-      "score": 84.13,
-      "volume_growth_pct": 129.83,
-      "ma5_distance_pct": 12.74,
-      "institutional_abs_lots": 82722.21,
-      "volume_rank": 2,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 175.0,
-      "exit": 179.0,
-      "exit_date": "2026-07-24",
-      "exit_reason": "forced_close",
-      "return": 0.022857142857142857,
-      "mfe": 0.05142857142857143,
-      "mae": -0.011428571428571429,
-      "trade_date": "2026-07-24",
-      "gross_return": 0.022857142857142857,
-      "reason": "insufficient_capital"
-    },
-    {
-      "signal_date": "2026-07-23",
-      "code": "2455",
-      "name": "全新",
-      "direction": "long",
-      "entry_trigger": 348.5,
-      "stop_loss": 331.0,
-      "target1": 375.0,
-      "target2": 383.5,
-      "score": 71.11,
-      "volume_growth_pct": 192.38,
-      "ma5_distance_pct": 13.23,
-      "institutional_abs_lots": 2104.53,
-      "volume_rank": 63,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 348.5,
-      "exit": 331.0,
-      "exit_date": "2026-07-24",
-      "exit_reason": "stop",
-      "return": -0.05021520803443329,
-      "mfe": 0.00860832137733142,
-      "mae": -0.07890961262553801,
-      "trade_date": "2026-07-24",
-      "gross_return": -0.05021520803443329,
-      "reason": "insufficient_capital"
-    },
-    {
-      "signal_date": "2026-07-23",
-      "code": "2481",
-      "name": "強茂",
-      "direction": "short",
-      "entry_trigger": 143.0,
-      "stop_loss": 150.0,
-      "target1": 132.5,
-      "target2": 129.0,
-      "score": 65.6,
-      "volume_growth_pct": 39.24,
-      "ma5_distance_pct": 1.9,
-      "institutional_abs_lots": 7402.8,
-      "volume_rank": 45,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 141.5,
-      "exit": 140.0,
-      "exit_date": "2026-07-24",
-      "exit_reason": "forced_close",
-      "return": 0.01060070671378092,
-      "mfe": 0.0176678445229682,
-      "mae": -0.0353356890459364,
-      "trade_date": "2026-07-24",
-      "gross_return": 0.01060070671378092,
-      "reason": "insufficient_capital"
-    },
-    {
-      "signal_date": "2026-07-23",
-      "code": "3450",
-      "name": "聯鈞",
-      "direction": "long",
-      "entry_trigger": 478.5,
-      "stop_loss": 454.5,
-      "target1": 515.0,
-      "target2": 527.0,
-      "score": 56.16,
-      "volume_growth_pct": 157.43,
-      "ma5_distance_pct": 8.67,
-      "institutional_abs_lots": 664.65,
-      "volume_rank": 74,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 478.5,
-      "exit": 454.5,
-      "exit_date": "2026-07-24",
-      "exit_reason": "stop",
-      "return": -0.050156739811912224,
-      "mfe": 0.024033437826541274,
-      "mae": -0.10762800417972831,
-      "trade_date": "2026-07-24",
-      "gross_return": -0.050156739811912224,
-      "reason": "insufficient_capital"
-    },
-    {
-      "signal_date": "2026-07-23",
-      "code": "4938",
-      "name": "和碩",
-      "direction": "long",
-      "entry_trigger": 88.0,
-      "stop_loss": 85.5,
-      "target1": 91.8,
-      "target2": 93.0,
-      "score": 49.26,
-      "volume_growth_pct": 83.61,
-      "ma5_distance_pct": 4.66,
-      "institutional_abs_lots": 10681.42,
-      "volume_rank": 43,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-07-24",
-      "entry": 88.0,
-      "exit": 88.4,
-      "exit_date": "2026-07-24",
-      "exit_reason": "forced_close",
-      "return": 0.00454545454545461,
-      "mfe": 0.027272727272727337,
-      "mae": -0.011363636363636364,
-      "trade_date": "2026-07-24",
-      "gross_return": 0.00454545454545461,
-      "reason": "daily_direction_limit"
-    },
     {
       "signal_date": "2026-07-24",
       "code": "8033",
@@ -37647,40 +37367,6 @@
     },
     {
       "signal_date": "2026-11-09",
-      "code": "4904",
-      "name": "遠傳",
-      "direction": "short",
-      "entry_trigger": 105.5,
-      "stop_loss": 107.5,
-      "target1": 102.5,
-      "target2": 101.5,
-      "score": 55.47,
-      "volume_growth_pct": 61.66,
-      "ma5_distance_pct": 4.85,
-      "institutional_abs_lots": 1430.66,
-      "volume_rank": 54,
-      "weights_used": {
-        "volume_growth_pct": 0.35,
-        "ma5_distance_pct": 0.3,
-        "institutional_lots": 0.25,
-        "volume_rank": 0.1
-      },
-      "status": "settled",
-      "triggered": true,
-      "entry_date": "2026-11-10",
-      "entry": 105.5,
-      "exit": 107.5,
-      "exit_date": "2026-11-10",
-      "exit_reason": "stop",
-      "return": -0.018957345971563982,
-      "mfe": 0.009478672985781991,
-      "mae": -0.018957345971563982,
-      "trade_date": "2026-11-10",
-      "gross_return": -0.018957345971563982,
-      "reason": "insufficient_capital"
-    },
-    {
-      "signal_date": "2026-11-09",
       "code": "6274",
       "name": "台燿",
       "direction": "short",
@@ -44716,612 +44402,782 @@
       "trade_date": "2026-12-17",
       "gross_return": 0.044534412955465584,
       "reason": "insufficient_capital"
+    },
+    {
+      "signal_date": "2026-12-17",
+      "code": "3036",
+      "name": "文曄",
+      "direction": "long",
+      "entry_trigger": 188.0,
+      "stop_loss": 179.0,
+      "target1": 201.5,
+      "target2": 206.0,
+      "score": 77.54,
+      "volume_growth_pct": 125.82,
+      "ma5_distance_pct": 8.71,
+      "institutional_abs_lots": 1743.24,
+      "volume_rank": 20,
+      "weights_used": {
+        "volume_growth_pct": 0.35,
+        "ma5_distance_pct": 0.3,
+        "institutional_lots": 0.25,
+        "volume_rank": 0.1
+      },
+      "status": "settled",
+      "triggered": true,
+      "entry_date": "2026-12-18",
+      "entry": 189.5,
+      "exit": 194.0,
+      "exit_date": "2026-12-18",
+      "exit_reason": "forced_close",
+      "return": 0.023746701846965697,
+      "mfe": 0.0395778364116095,
+      "mae": -0.0079155672823219,
+      "trade_date": "2026-12-18",
+      "gross_return": 0.023746701846965697,
+      "reason": "insufficient_capital"
+    },
+    {
+      "signal_date": "2026-12-17",
+      "code": "3706",
+      "name": "神達",
+      "direction": "long",
+      "entry_trigger": 64.5,
+      "stop_loss": 62.9,
+      "target1": 66.9,
+      "target2": 67.7,
+      "score": 58.07,
+      "volume_growth_pct": 59.47,
+      "ma5_distance_pct": 5.44,
+      "institutional_abs_lots": 4385.5,
+      "volume_rank": 87,
+      "weights_used": {
+        "volume_growth_pct": 0.35,
+        "ma5_distance_pct": 0.3,
+        "institutional_lots": 0.25,
+        "volume_rank": 0.1
+      },
+      "status": "settled",
+      "triggered": true,
+      "entry_date": "2026-12-18",
+      "entry": 65.3,
+      "exit": 65.3,
+      "exit_date": "2026-12-18",
+      "exit_reason": "forced_close",
+      "return": 0.0,
+      "mfe": 0.019908116385911136,
+      "mae": -0.019908116385911136,
+      "trade_date": "2026-12-18",
+      "gross_return": 0.0,
+      "reason": "insufficient_capital"
+    },
+    {
+      "signal_date": "2026-12-17",
+      "code": "2376",
+      "name": "技嘉",
+      "direction": "long",
+      "entry_trigger": 241.5,
+      "stop_loss": 229.5,
+      "target1": 259.5,
+      "target2": 265.5,
+      "score": 46.27,
+      "volume_growth_pct": 25.2,
+      "ma5_distance_pct": 8.69,
+      "institutional_abs_lots": 2163.72,
+      "volume_rank": 55,
+      "weights_used": {
+        "volume_growth_pct": 0.35,
+        "ma5_distance_pct": 0.3,
+        "institutional_lots": 0.25,
+        "volume_rank": 0.1
+      },
+      "status": "settled",
+      "triggered": true,
+      "entry_date": "2026-12-18",
+      "entry": 241.5,
+      "exit": 238.0,
+      "exit_date": "2026-12-18",
+      "exit_reason": "forced_close",
+      "return": -0.014492753623188406,
+      "mfe": 0.018633540372670808,
+      "mae": -0.033126293995859216,
+      "trade_date": "2026-12-18",
+      "gross_return": -0.014492753623188406,
+      "reason": "insufficient_capital"
+    },
+    {
+      "signal_date": "2026-12-17",
+      "code": "2471",
+      "name": "資通",
+      "direction": "long",
+      "entry_trigger": 100.0,
+      "stop_loss": 95.0,
+      "target1": 107.5,
+      "target2": 110.0,
+      "score": 44.81,
+      "volume_growth_pct": 22.36,
+      "ma5_distance_pct": 9.81,
+      "institutional_abs_lots": 319.52,
+      "volume_rank": 14,
+      "weights_used": {
+        "volume_growth_pct": 0.35,
+        "ma5_distance_pct": 0.3,
+        "institutional_lots": 0.25,
+        "volume_rank": 0.1
+      },
+      "status": "settled",
+      "triggered": true,
+      "entry_date": "2026-12-18",
+      "entry": 100.0,
+      "exit": 95.0,
+      "exit_date": "2026-12-18",
+      "exit_reason": "stop",
+      "return": -0.05,
+      "mfe": 0.035,
+      "mae": -0.06799999999999998,
+      "trade_date": "2026-12-18",
+      "gross_return": -0.05,
+      "reason": "insufficient_capital"
+    },
+    {
+      "signal_date": "2026-12-17",
+      "code": "2367",
+      "name": "燿華",
+      "direction": "long",
+      "entry_trigger": 37.5,
+      "stop_loss": 36.2,
+      "target1": 39.45,
+      "target2": 40.1,
+      "score": 31.59,
+      "volume_growth_pct": 50.15,
+      "ma5_distance_pct": 5.18,
+      "institutional_abs_lots": 16.15,
+      "volume_rank": 74,
+      "weights_used": {
+        "volume_growth_pct": 0.35,
+        "ma5_distance_pct": 0.3,
+        "institutional_lots": 0.25,
+        "volume_rank": 0.1
+      },
+      "status": "settled",
+      "triggered": true,
+      "entry_date": "2026-12-18",
+      "entry": 38.5,
+      "exit": 36.2,
+      "exit_date": "2026-12-18",
+      "exit_reason": "stop",
+      "return": -0.05974025974025966,
+      "mfe": 0.010389610389610353,
+      "mae": -0.07792207792207792,
+      "trade_date": "2026-12-18",
+      "gross_return": -0.05974025974025966,
+      "reason": "insufficient_capital"
     }
   ],
   "peak_positions": 1,
   "open_positions": 0,
-  "gross_pnl": -329199.9999999999,
-  "net_pnl": -558021.1794999999,
-  "costs": 228821.17949999997,
+  "gross_pnl": -331729.9999999999,
+  "net_pnl": -560414.8504999998,
+  "costs": 228684.8504999999,
   "equity_curve": [
     {
-      "date": "2026-07-24",
-      "equity": 981815.7474999998,
-      "cash": 981815.7474999998,
-      "open_positions": 0
-    },
-    {
       "date": "2026-07-27",
-      "equity": 970790.1499999999,
-      "cash": 970790.1499999999,
+      "equity": 988974.4025000001,
+      "cash": 988974.4025000001,
       "open_positions": 0
     },
     {
       "date": "2026-07-28",
-      "equity": 957298.444,
-      "cash": 957298.444,
+      "equity": 975026.1215000002,
+      "cash": 975026.1215000002,
       "open_positions": 0
     },
     {
       "date": "2026-07-29",
-      "equity": 935009.3279999999,
-      "cash": 935009.3279999999,
+      "equity": 950644.3425000001,
+      "cash": 950644.3425000001,
       "open_positions": 0
     },
     {
       "date": "2026-07-30",
-      "equity": 921544.1854999998,
-      "cash": 921544.1854999998,
+      "equity": 937179.2000000001,
+      "cash": 937179.2000000001,
       "open_positions": 0
     },
     {
       "date": "2026-07-31",
-      "equity": 921912.5754999998,
-      "cash": 921912.5754999998,
+      "equity": 937547.5900000001,
+      "cash": 937547.5900000001,
       "open_positions": 0
     },
     {
       "date": "2026-08-03",
-      "equity": 912691.5354999998,
-      "cash": 912691.5354999998,
+      "equity": 928326.55,
+      "cash": 928326.55,
       "open_positions": 0
     },
     {
       "date": "2026-08-04",
-      "equity": 917751.7104999998,
-      "cash": 917751.7104999998,
+      "equity": 933386.7250000001,
+      "cash": 933386.7250000001,
       "open_positions": 0
     },
     {
       "date": "2026-08-05",
-      "equity": 914203.948,
-      "cash": 914203.948,
+      "equity": 929838.9625000003,
+      "cash": 929838.9625000003,
       "open_positions": 0
     },
     {
       "date": "2026-08-06",
-      "equity": 906472.9330000001,
-      "cash": 906472.9330000001,
+      "equity": 921325.4900000003,
+      "cash": 921325.4900000003,
       "open_positions": 0
     },
     {
       "date": "2026-08-07",
-      "equity": 901809.023,
-      "cash": 901809.023,
+      "equity": 916661.5800000003,
+      "cash": 916661.5800000003,
       "open_positions": 0
     },
     {
       "date": "2026-08-10",
-      "equity": 897406.7455000001,
-      "cash": 897406.7455000001,
+      "equity": 912259.3025000003,
+      "cash": 912259.3025000003,
       "open_positions": 0
     },
     {
       "date": "2026-08-11",
-      "equity": 892854.5055000001,
-      "cash": 892854.5055000001,
+      "equity": 906910.8525000003,
+      "cash": 906910.8525000003,
       "open_positions": 0
     },
     {
       "date": "2026-08-12",
-      "equity": 895078.3980000002,
-      "cash": 895078.3980000002,
+      "equity": 909134.7450000002,
+      "cash": 909134.7450000002,
       "open_positions": 0
     },
     {
       "date": "2026-08-13",
-      "equity": 883306.9630000001,
-      "cash": 883306.9630000001,
+      "equity": 897363.3100000002,
+      "cash": 897363.3100000002,
       "open_positions": 0
     },
     {
       "date": "2026-08-14",
-      "equity": 878202.9255,
-      "cash": 878202.9255,
+      "equity": 891543.1025,
+      "cash": 891543.1025,
       "open_positions": 0
     },
     {
       "date": "2026-08-17",
-      "equity": 866990.1120000001,
-      "cash": 866990.1120000001,
+      "equity": 877682.3925000001,
+      "cash": 877682.3925000001,
       "open_positions": 0
     },
     {
       "date": "2026-08-18",
-      "equity": 869278.507,
-      "cash": 869278.507,
+      "equity": 879519.4575,
+      "cash": 879519.4575,
       "open_positions": 0
     },
     {
       "date": "2026-08-19",
-      "equity": 871185.672,
-      "cash": 871185.672,
+      "equity": 881426.6225,
+      "cash": 881426.6225,
       "open_positions": 0
     },
     {
       "date": "2026-08-20",
-      "equity": 859423.892,
-      "cash": 859423.892,
+      "equity": 869664.8425,
+      "cash": 869664.8425,
       "open_positions": 0
     },
     {
       "date": "2026-08-21",
-      "equity": 856952.587,
-      "cash": 856952.587,
+      "equity": 867193.5375000001,
+      "cash": 867193.5375000001,
       "open_positions": 0
     },
     {
       "date": "2026-08-24",
-      "equity": 849479.5345000001,
-      "cash": 849479.5345000001,
+      "equity": 859720.4850000001,
+      "cash": 859720.4850000001,
       "open_positions": 0
     },
     {
       "date": "2026-08-25",
-      "equity": 847502.3969999999,
-      "cash": 847502.3969999999,
+      "equity": 857743.3474999999,
+      "cash": 857743.3474999999,
       "open_positions": 0
     },
     {
       "date": "2026-08-26",
-      "equity": 828082.8195,
-      "cash": 828082.8195,
+      "equity": 838323.77,
+      "cash": 838323.77,
       "open_positions": 0
     },
     {
       "date": "2026-08-27",
-      "equity": 825205.0945000001,
-      "cash": 825205.0945000001,
+      "equity": 835446.0450000002,
+      "cash": 835446.0450000002,
       "open_positions": 0
     },
     {
       "date": "2026-08-28",
-      "equity": 814567.1395000003,
-      "cash": 814567.1395000003,
+      "equity": 824808.0900000003,
+      "cash": 824808.0900000003,
       "open_positions": 0
     },
     {
       "date": "2026-08-31",
-      "equity": 807407.6045000002,
-      "cash": 807407.6045000002,
+      "equity": 817648.5550000003,
+      "cash": 817648.5550000003,
       "open_positions": 0
     },
     {
       "date": "2026-09-01",
-      "equity": 809996.5620000004,
-      "cash": 809996.5620000004,
+      "equity": 820237.5125000004,
+      "cash": 820237.5125000004,
       "open_positions": 0
     },
     {
       "date": "2026-09-02",
-      "equity": 808804.7045000005,
-      "cash": 808804.7045000005,
+      "equity": 819045.6550000005,
+      "cash": 819045.6550000005,
       "open_positions": 0
     },
     {
       "date": "2026-09-03",
-      "equity": 793800.9145000004,
-      "cash": 793800.9145000004,
+      "equity": 804041.8650000005,
+      "cash": 804041.8650000005,
       "open_positions": 0
     },
     {
       "date": "2026-09-04",
-      "equity": 773031.5995000002,
-      "cash": 773031.5995000002,
+      "equity": 783272.5500000003,
+      "cash": 783272.5500000003,
       "open_positions": 0
     },
     {
       "date": "2026-09-07",
-      "equity": 758709.1245000003,
-      "cash": 758709.1245000003,
+      "equity": 768950.0750000003,
+      "cash": 768950.0750000003,
       "open_positions": 0
     },
     {
       "date": "2026-09-08",
-      "equity": 740870.1745000001,
-      "cash": 740870.1745000001,
+      "equity": 750092.7550000001,
+      "cash": 750092.7550000001,
       "open_positions": 0
     },
     {
       "date": "2026-09-09",
-      "equity": 740285.0345000001,
-      "cash": 740285.0345000001,
+      "equity": 749507.6150000002,
+      "cash": 749507.6150000002,
       "open_positions": 0
     },
     {
       "date": "2026-09-10",
-      "equity": 736833.292,
-      "cash": 736833.292,
+      "equity": 746055.8725000002,
+      "cash": 746055.8725000002,
       "open_positions": 0
     },
     {
       "date": "2026-09-11",
-      "equity": 732947.4420000002,
-      "cash": 732947.4420000002,
+      "equity": 742170.0225000003,
+      "cash": 742170.0225000003,
       "open_positions": 0
     },
     {
       "date": "2026-09-14",
-      "equity": 725648.2770000001,
-      "cash": 725648.2770000001,
+      "equity": 734870.8575000003,
+      "cash": 734870.8575000003,
       "open_positions": 0
     },
     {
       "date": "2026-09-15",
-      "equity": 721040.8395000001,
-      "cash": 721040.8395000001,
+      "equity": 730263.4200000003,
+      "cash": 730263.4200000003,
       "open_positions": 0
     },
     {
       "date": "2026-09-16",
-      "equity": 715252.0295000002,
-      "cash": 715252.0295000002,
+      "equity": 724474.6100000003,
+      "cash": 724474.6100000003,
       "open_positions": 0
     },
     {
       "date": "2026-09-17",
-      "equity": 716065.2745000003,
-      "cash": 716065.2745000003,
+      "equity": 725287.8550000004,
+      "cash": 725287.8550000004,
       "open_positions": 0
     },
     {
       "date": "2026-09-18",
-      "equity": 719468.5320000002,
-      "cash": 719468.5320000002,
+      "equity": 728691.1125000004,
+      "cash": 728691.1125000004,
       "open_positions": 0
     },
     {
       "date": "2026-09-21",
-      "equity": 712278.5145000003,
-      "cash": 712278.5145000003,
+      "equity": 721501.0950000004,
+      "cash": 721501.0950000004,
       "open_positions": 0
     },
     {
       "date": "2026-09-22",
-      "equity": 709599.8245000005,
-      "cash": 709599.8245000005,
+      "equity": 717503.4325000006,
+      "cash": 717503.4325000006,
       "open_positions": 0
     },
     {
       "date": "2026-09-23",
-      "equity": 701385.2670000002,
-      "cash": 701385.2670000002,
+      "equity": 709288.8750000005,
+      "cash": 709288.8750000005,
       "open_positions": 0
     },
     {
       "date": "2026-09-24",
-      "equity": 695052.1545000003,
-      "cash": 695052.1545000003,
+      "equity": 702955.7625000005,
+      "cash": 702955.7625000005,
       "open_positions": 0
     },
     {
       "date": "2026-09-29",
-      "equity": 688968.1345000004,
-      "cash": 688968.1345000004,
+      "equity": 696871.7425000006,
+      "cash": 696871.7425000006,
       "open_positions": 0
     },
     {
       "date": "2026-09-30",
-      "equity": 697077.1495000003,
-      "cash": 697077.1495000003,
+      "equity": 704277.4200000005,
+      "cash": 704277.4200000005,
       "open_positions": 0
     },
     {
       "date": "2026-10-01",
-      "equity": 692150.6420000002,
-      "cash": 692150.6420000002,
+      "equity": 699350.9125000004,
+      "cash": 699350.9125000004,
       "open_positions": 0
     },
     {
       "date": "2026-10-02",
-      "equity": 687587.5245000003,
-      "cash": 687587.5245000003,
+      "equity": 694711.8875000007,
+      "cash": 694711.8875000007,
       "open_positions": 0
     },
     {
       "date": "2026-10-05",
-      "equity": 681363.9195000002,
-      "cash": 681363.9195000002,
+      "equity": 688488.2825000006,
+      "cash": 688488.2825000006,
       "open_positions": 0
     },
     {
       "date": "2026-10-06",
-      "equity": 667039.8920000001,
-      "cash": 667039.8920000001,
+      "equity": 673865.3175000005,
+      "cash": 673865.3175000005,
       "open_positions": 0
     },
     {
       "date": "2026-10-07",
-      "equity": 661609.0670000002,
-      "cash": 661609.0670000002,
+      "equity": 668434.4925000005,
+      "cash": 668434.4925000005,
       "open_positions": 0
     },
     {
       "date": "2026-10-08",
-      "equity": 654762.7770000002,
-      "cash": 654762.7770000002,
+      "equity": 662400.7675000005,
+      "cash": 662400.7675000005,
       "open_positions": 0
     },
     {
       "date": "2026-10-12",
-      "equity": 646837.2140000003,
-      "cash": 646837.2140000003,
+      "equity": 654475.2045000006,
+      "cash": 654475.2045000006,
       "open_positions": 0
     },
     {
       "date": "2026-10-13",
-      "equity": 637975.0140000001,
-      "cash": 637975.0140000001,
+      "equity": 645011.8420000004,
+      "cash": 645011.8420000004,
       "open_positions": 0
     },
     {
       "date": "2026-10-14",
-      "equity": 631949.729,
-      "cash": 631949.729,
+      "equity": 638986.5570000004,
+      "cash": 638986.5570000004,
       "open_positions": 0
     },
     {
       "date": "2026-10-15",
-      "equity": 631949.729,
-      "cash": 631949.729,
+      "equity": 638986.5570000004,
+      "cash": 638986.5570000004,
       "open_positions": 0
     },
     {
       "date": "2026-10-16",
-      "equity": 627894.019,
-      "cash": 627894.019,
+      "equity": 634930.8470000003,
+      "cash": 634930.8470000003,
       "open_positions": 0
     },
     {
       "date": "2026-10-19",
-      "equity": 625794.664,
-      "cash": 625794.664,
+      "equity": 632831.4920000003,
+      "cash": 632831.4920000003,
       "open_positions": 0
     },
     {
       "date": "2026-10-20",
-      "equity": 622110.6365,
-      "cash": 622110.6365,
+      "equity": 629147.4645000004,
+      "cash": 629147.4645000004,
       "open_positions": 0
     },
     {
       "date": "2026-10-21",
-      "equity": 618573.899,
-      "cash": 618573.899,
+      "equity": 625610.7270000004,
+      "cash": 625610.7270000004,
       "open_positions": 0
     },
     {
       "date": "2026-10-22",
-      "equity": 610304.9774999999,
-      "cash": 610304.9774999999,
+      "equity": 617341.8055000004,
+      "cash": 617341.8055000004,
       "open_positions": 0
     },
     {
       "date": "2026-10-27",
-      "equity": 602004.9384999998,
-      "cash": 602004.9384999998,
+      "equity": 609041.7665000003,
+      "cash": 609041.7665000003,
       "open_positions": 0
     },
     {
       "date": "2026-10-28",
-      "equity": 597224.7434999997,
-      "cash": 597224.7434999997,
+      "equity": 604261.5715000002,
+      "cash": 604261.5715000002,
       "open_positions": 0
     },
     {
       "date": "2026-10-29",
-      "equity": 587650.8134999998,
-      "cash": 587650.8134999998,
+      "equity": 594687.6415000003,
+      "cash": 594687.6415000003,
       "open_positions": 0
     },
     {
       "date": "2026-10-30",
-      "equity": 581437.0034999999,
-      "cash": 581437.0034999999,
+      "equity": 588473.8315000003,
+      "cash": 588473.8315000003,
       "open_positions": 0
     },
     {
       "date": "2026-11-02",
-      "equity": 568923.0189999999,
-      "cash": 568923.0189999999,
+      "equity": 575959.8470000003,
+      "cash": 575959.8470000003,
       "open_positions": 0
     },
     {
       "date": "2026-11-03",
-      "equity": 561321.7914999999,
-      "cash": 561321.7914999999,
+      "equity": 568358.6195000004,
+      "cash": 568358.6195000004,
       "open_positions": 0
     },
     {
       "date": "2026-11-04",
-      "equity": 548351.1014999999,
-      "cash": 548351.1014999999,
+      "equity": 555387.9295000003,
+      "cash": 555387.9295000003,
       "open_positions": 0
     },
     {
       "date": "2026-11-05",
-      "equity": 548351.1014999999,
-      "cash": 548351.1014999999,
+      "equity": 555387.9295000003,
+      "cash": 555387.9295000003,
       "open_positions": 0
     },
     {
       "date": "2026-11-06",
-      "equity": 534316.8489999998,
-      "cash": 534316.8489999998,
+      "equity": 540738.2095000002,
+      "cash": 540738.2095000002,
       "open_positions": 0
     },
     {
       "date": "2026-11-09",
-      "equity": 530065.0614999997,
-      "cash": 530065.0614999997,
+      "equity": 536486.4220000001,
+      "cash": 536486.4220000001,
       "open_positions": 0
     },
     {
       "date": "2026-11-10",
-      "equity": 525179.2339999996,
-      "cash": 525179.2339999996,
+      "equity": 529141.6695,
+      "cash": 529141.6695,
       "open_positions": 0
     },
     {
       "date": "2026-11-11",
-      "equity": 516348.05899999954,
-      "cash": 516348.05899999954,
+      "equity": 520310.49450000003,
+      "cash": 520310.49450000003,
       "open_positions": 0
     },
     {
       "date": "2026-11-12",
-      "equity": 517229.2714999995,
-      "cash": 517229.2714999995,
+      "equity": 521191.707,
+      "cash": 521191.707,
       "open_positions": 0
     },
     {
       "date": "2026-11-13",
-      "equity": 509926.3214999995,
-      "cash": 509926.3214999995,
+      "equity": 513463.9369999999,
+      "cash": 513463.9369999999,
       "open_positions": 0
     },
     {
       "date": "2026-11-16",
-      "equity": 506469.64899999945,
-      "cash": 506469.64899999945,
+      "equity": 510007.2644999999,
+      "cash": 510007.2644999999,
       "open_positions": 0
     },
     {
       "date": "2026-11-17",
-      "equity": 494960.20149999944,
-      "cash": 494960.20149999944,
+      "equity": 498497.81699999986,
+      "cash": 498497.81699999986,
       "open_positions": 0
     },
     {
       "date": "2026-11-18",
-      "equity": 489702.6164999995,
-      "cash": 489702.6164999995,
+      "equity": 493240.2319999999,
+      "cash": 493240.2319999999,
       "open_positions": 0
     },
     {
       "date": "2026-11-19",
-      "equity": 485964.9239999995,
-      "cash": 485964.9239999995,
+      "equity": 489502.5394999999,
+      "cash": 489502.5394999999,
       "open_positions": 0
     },
     {
       "date": "2026-11-20",
-      "equity": 491467.1264999995,
-      "cash": 491467.1264999995,
+      "equity": 495004.7419999999,
+      "cash": 495004.7419999999,
       "open_positions": 0
     },
     {
       "date": "2026-11-23",
-      "equity": 483123.18799999944,
-      "cash": 483123.18799999944,
+      "equity": 486472.5719999998,
+      "cash": 486472.5719999998,
       "open_positions": 0
     },
     {
       "date": "2026-11-24",
-      "equity": 483123.18799999944,
-      "cash": 483123.18799999944,
+      "equity": 486472.5719999998,
+      "cash": 486472.5719999998,
       "open_positions": 0
     },
     {
       "date": "2026-11-25",
-      "equity": 480871.75799999945,
-      "cash": 480871.75799999945,
+      "equity": 484221.1419999998,
+      "cash": 484221.1419999998,
       "open_positions": 0
     },
     {
       "date": "2026-11-26",
-      "equity": 478720.4954999995,
-      "cash": 478720.4954999995,
+      "equity": 482069.87949999986,
+      "cash": 482069.87949999986,
       "open_positions": 0
     },
     {
       "date": "2026-11-27",
-      "equity": 480636.8254999995,
-      "cash": 480636.8254999995,
+      "equity": 483986.2094999999,
+      "cash": 483986.2094999999,
       "open_positions": 0
     },
     {
       "date": "2026-11-30",
-      "equity": 482455.8004999995,
-      "cash": 482455.8004999995,
+      "equity": 485805.1844999998,
+      "cash": 485805.1844999998,
       "open_positions": 0
     },
     {
       "date": "2026-12-01",
-      "equity": 477275.7554999996,
-      "cash": 477275.7554999996,
+      "equity": 480625.13949999993,
+      "cash": 480625.13949999993,
       "open_positions": 0
     },
     {
       "date": "2026-12-02",
-      "equity": 475310.4804999996,
-      "cash": 475310.4804999996,
+      "equity": 478659.8644999999,
+      "cash": 478659.8644999999,
       "open_positions": 0
     },
     {
       "date": "2026-12-03",
-      "equity": 466719.79549999966,
-      "cash": 466719.79549999966,
+      "equity": 470069.17949999997,
+      "cash": 470069.17949999997,
       "open_positions": 0
     },
     {
       "date": "2026-12-04",
-      "equity": 462275.4104999997,
-      "cash": 462275.4104999997,
+      "equity": 465624.7945,
+      "cash": 465624.7945,
       "open_positions": 0
     },
     {
       "date": "2026-12-07",
-      "equity": 466065.79299999966,
-      "cash": 466065.79299999966,
+      "equity": 469415.17699999997,
+      "cash": 469415.17699999997,
       "open_positions": 0
     },
     {
       "date": "2026-12-08",
-      "equity": 458102.64549999963,
-      "cash": 458102.64549999963,
+      "equity": 461452.02949999995,
+      "cash": 461452.02949999995,
       "open_positions": 0
     },
     {
       "date": "2026-12-09",
-      "equity": 460742.78299999965,
-      "cash": 460742.78299999965,
+      "equity": 464092.16699999996,
+      "cash": 464092.16699999996,
       "open_positions": 0
     },
     {
       "date": "2026-12-10",
-      "equity": 457108.86299999966,
-      "cash": 457108.86299999966,
+      "equity": 460458.247,
+      "cash": 460458.247,
       "open_positions": 0
     },
     {
       "date": "2026-12-11",
-      "equity": 459664.8704999996,
-      "cash": 459664.8704999996,
+      "equity": 463014.2544999999,
+      "cash": 463014.2544999999,
       "open_positions": 0
     },
     {
       "date": "2026-12-14",
-      "equity": 454952.7104999996,
-      "cash": 454952.7104999996,
+      "equity": 458385.75699999987,
+      "cash": 458385.75699999987,
       "open_positions": 0
     },
     {
       "date": "2026-12-15",
-      "equity": 456116.95049999957,
-      "cash": 456116.95049999957,
+      "equity": 459549.99699999986,
+      "cash": 459549.99699999986,
       "open_positions": 0
     },
     {
       "date": "2026-12-16",
-      "equity": 445306.4304999996,
-      "cash": 445306.4304999996,
+      "equity": 448490.07949999993,
+      "cash": 448490.07949999993,
       "open_positions": 0
     },
     {
       "date": "2026-12-17",
-      "equity": 441978.8204999997,
-      "cash": 441978.8204999997,
+      "equity": 445162.4695,
+      "cash": 445162.4695,
+      "open_positions": 0
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 439585.14950000006,
+      "cash": 439585.14950000006,
       "open_positions": 0
     }
   ],
@@ -45336,20 +45192,20 @@
   },
   "event_order": "existing_exits_then_priority_entries_then_same_day_exits",
   "exposure": {
-    "peak_notional": 192150.0,
-    "peak_fraction_of_initial_capital": 0.19215,
+    "peak_notional": 196000.0,
+    "peak_fraction_of_initial_capital": 0.196,
     "by_direction": {
       "long": {
-        "peak_notional": 192150.0,
-        "realized_trades": 309,
-        "gross_pnl": -141460.0000000001,
-        "net_pnl": -261072.55900000015
+        "peak_notional": 196000.0,
+        "realized_trades": 307,
+        "gross_pnl": -136780.00000000006,
+        "net_pnl": -255605.60050000018
       },
       "short": {
-        "peak_notional": 192050.0,
+        "peak_notional": 190560.0,
         "realized_trades": 252,
-        "gross_pnl": -187740.0,
-        "net_pnl": -296948.6205
+        "gross_pnl": -194950.00000000003,
+        "net_pnl": -304809.2499999998
       }
     }
   },
