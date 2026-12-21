@@ -1,7 +1,4 @@
 {
-  "started_at": "2026-12-18T22:58:45+08:00",
-  "completed_at": "2026-12-18T23:00:32+08:00",
-  "status": "success",
   "data_date": "2026-12-18",
   "strategy_campaign": {
     "id": "one_month_winrate_pf_20261020",
@@ -682,9 +679,106 @@
       "snapshot_id": "2026-12-18:post_close"
     }
   },
+  "started_at": "2026-12-21T10:34:00+08:00",
+  "completed_at": "2026-12-21T10:34:25+08:00",
+  "status": "success",
+  "run_mode": "market_closed_carry_forward",
+  "market_session": {
+    "status": "paused_no_new_official_session",
+    "requested_date": "2026-12-21",
+    "latest_official_date": "2026-12-18",
+    "notice": "2026-12-21 官方尚無新交易日資料；沿用 2026-12-18 觀察資料並暫停執行。"
+  },
+  "execution_eligibility": {
+    "version": "official-day-trade-v1",
+    "source_date": "2026-12-18",
+    "requested_date": "2026-12-21",
+    "execution_for_signal_date": "paused_no_new_official_session",
+    "enforced": true,
+    "score_effect": "none",
+    "eligible_count": 0,
+    "filtered_count": 10,
+    "filtered_out": [
+      {
+        "code": "2464",
+        "name": "盟立",
+        "direction": "long",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-18"
+      },
+      {
+        "code": "6285",
+        "name": "啟碁",
+        "direction": "long",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-18"
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "direction": "long",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-18"
+      },
+      {
+        "code": "8050",
+        "name": "廣積",
+        "direction": "long",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-18"
+      },
+      {
+        "code": "2049",
+        "name": "上銀",
+        "direction": "long",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-18"
+      },
+      {
+        "code": "2880",
+        "name": "華南金",
+        "direction": "short",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-18"
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金",
+        "direction": "short",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-18"
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
+        "direction": "short",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-18"
+      },
+      {
+        "code": "1802",
+        "name": "台玻",
+        "direction": "short",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-18"
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "direction": "short",
+        "reason": "no_new_official_session",
+        "source_date": "2026-12-18"
+      }
+    ],
+    "sources": [
+      "https://www.twse.com.tw/rwd/zh/dayTrading/TWTB4U",
+      "https://www.tpex.org.tw/openapi/v1/tpex_securities"
+    ],
+    "notice": "官方兩市場未同時提供新交易日資料；沿用觀察資料並暫停所有可執行訊號。"
+  },
   "health": {
     "overall": "ok",
-    "generated_at": "2026-12-18T23:00:32+08:00",
+    "generated_at": "2026-12-21T10:34:25+08:00",
     "sources": {
       "daily_status": {
         "status": "ok",
@@ -713,12 +807,17 @@
       }
     },
     "latest_data_date": "2026-12-18",
-    "market_session": null,
+    "market_session": {
+      "status": "paused_no_new_official_session",
+      "requested_date": "2026-12-21",
+      "latest_official_date": "2026-12-18",
+      "notice": "2026-12-21 官方尚無新交易日資料；沿用 2026-12-18 觀察資料並暫停執行。"
+    },
     "pipeline": {
       "status": "success",
-      "completed_at": "2026-12-18T23:00:32+08:00",
+      "completed_at": "2026-12-21T10:34:25+08:00",
       "data_date": "2026-12-18",
-      "freshness": "fresh"
+      "freshness": "paused"
     },
     "strategy": {
       "version": 2,
@@ -738,7 +837,7 @@
       "remaining": 41
     },
     "desktop_version": "2026.12.03.1",
-    "next_update": "2026-12-19T06:30:00+08:00",
+    "next_update": "2026-12-22T06:30:00+08:00",
     "recent_error": null
   }
 }
