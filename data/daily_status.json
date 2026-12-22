@@ -1,11 +1,14 @@
 {
-  "data_date": "2026-12-18",
+  "started_at": "2026-12-22T12:06:20+08:00",
+  "completed_at": "2026-12-22T12:08:35+08:00",
+  "status": "success",
+  "data_date": "2026-12-21",
   "strategy_campaign": {
     "id": "one_month_winrate_pf_20261020",
     "status": "complete",
     "start_date": "2026-10-20",
     "end_date": "2026-11-20",
-    "as_of_date": "2026-12-18",
+    "as_of_date": "2026-12-21",
     "objective": "improve_standard_win_rate_and_profit_factor",
     "baseline": {
       "data_date": "2026-10-16",
@@ -17,9 +20,9 @@
       "stress_round_trip_cost": 0.00535
     },
     "current": {
-      "win_rate": 0.3606425702811245,
-      "profit_factor": 0.506050192203934,
-      "average_return": -0.00973531601631836
+      "win_rate": 0.35948759007205766,
+      "profit_factor": 0.5034890169949572,
+      "average_return": -0.009782218953135805
     },
     "metric_checks": {
       "win_rate_above_baseline": true,
@@ -61,168 +64,168 @@
   "errors": [],
   "backtest": {
     "period": {
-      "from": "2026-07-24",
-      "to": "2026-12-17"
+      "from": "2026-07-27",
+      "to": "2026-12-18"
     },
     "metrics": {
-      "signals": 1642,
-      "trades": 1245,
-      "triggered": 1245,
-      "untriggered": 397,
+      "signals": 1644,
+      "trades": 1249,
+      "triggered": 1249,
+      "untriggered": 395,
       "unresolved": 0,
-      "win_rate": 0.39759036144578314,
-      "average_return": -0.005385316016318333,
-      "median_return": -0.010775862068965518,
-      "cumulative_return": -0.4500562644646756,
-      "max_drawdown": -0.45522767594199476,
-      "profit_factor": 0.6837872169091055,
+      "win_rate": 0.3971176941553243,
+      "average_return": -0.005432218953135779,
+      "median_return": -0.010622154779969693,
+      "cumulative_return": -0.4533638826523797,
+      "max_drawdown": -0.4554307652922902,
+      "profit_factor": 0.6808418489863091,
       "signal_days": 100,
       "long": {
         "signals": 892,
-        "trades": 693,
-        "triggered": 693,
-        "untriggered": 199,
+        "trades": 698,
+        "triggered": 698,
+        "untriggered": 194,
         "unresolved": 0,
-        "win_rate": 0.41125541125541126,
-        "average_return": -0.0045932469634775465,
-        "median_return": -0.012012012012012012,
-        "cumulative_return": -0.46777326652182305,
-        "max_drawdown": -0.49759486259162045,
-        "profit_factor": 0.7523367128382451
+        "win_rate": 0.41117478510028654,
+        "average_return": -0.004605168094611439,
+        "median_return": -0.011827480779615266,
+        "cumulative_return": -0.4731574657523383,
+        "max_drawdown": -0.49759486259162067,
+        "profit_factor": 0.7522661409061399
       },
       "short": {
-        "signals": 750,
-        "trades": 552,
-        "triggered": 552,
-        "untriggered": 198,
+        "signals": 752,
+        "trades": 551,
+        "triggered": 551,
+        "untriggered": 201,
         "unresolved": 0,
-        "win_rate": 0.3804347826086957,
-        "average_return": -0.006379707055482594,
-        "median_return": -0.009942011795328009,
-        "cumulative_return": -0.523897353172402,
-        "max_drawdown": -0.5249124827564905,
-        "profit_factor": 0.5782806870037539
+        "win_rate": 0.3793103448275862,
+        "average_return": -0.006479916773916169,
+        "median_return": -0.00975609756097561,
+        "cumulative_return": -0.5271969239068205,
+        "max_drawdown": -0.528059584652444,
+        "profit_factor": 0.5689605575088603
       }
     },
     "metrics_scenarios": {
       "gross": {
-        "signals": 1642,
-        "trades": 1245,
-        "triggered": 1245,
-        "untriggered": 397,
+        "signals": 1644,
+        "trades": 1249,
+        "triggered": 1249,
+        "untriggered": 395,
         "unresolved": 0,
-        "win_rate": 0.39759036144578314,
-        "average_return": -0.005385316016318333,
-        "median_return": -0.010775862068965518,
-        "cumulative_return": -0.4500562644646756,
-        "max_drawdown": -0.45522767594199476,
-        "profit_factor": 0.6837872169091055,
+        "win_rate": 0.3971176941553243,
+        "average_return": -0.005432218953135779,
+        "median_return": -0.010622154779969693,
+        "cumulative_return": -0.4533638826523797,
+        "max_drawdown": -0.4554307652922902,
+        "profit_factor": 0.6808418489863091,
         "signal_days": 100,
         "long": {
           "signals": 892,
-          "trades": 693,
-          "triggered": 693,
-          "untriggered": 199,
+          "trades": 698,
+          "triggered": 698,
+          "untriggered": 194,
           "unresolved": 0,
-          "win_rate": 0.41125541125541126,
-          "average_return": -0.0045932469634775465,
-          "median_return": -0.012012012012012012,
-          "cumulative_return": -0.46777326652182305,
-          "max_drawdown": -0.49759486259162045,
-          "profit_factor": 0.7523367128382451
+          "win_rate": 0.41117478510028654,
+          "average_return": -0.004605168094611439,
+          "median_return": -0.011827480779615266,
+          "cumulative_return": -0.4731574657523383,
+          "max_drawdown": -0.49759486259162067,
+          "profit_factor": 0.7522661409061399
         },
         "short": {
-          "signals": 750,
-          "trades": 552,
-          "triggered": 552,
-          "untriggered": 198,
+          "signals": 752,
+          "trades": 551,
+          "triggered": 551,
+          "untriggered": 201,
           "unresolved": 0,
-          "win_rate": 0.3804347826086957,
-          "average_return": -0.006379707055482594,
-          "median_return": -0.009942011795328009,
-          "cumulative_return": -0.523897353172402,
-          "max_drawdown": -0.5249124827564905,
-          "profit_factor": 0.5782806870037539
+          "win_rate": 0.3793103448275862,
+          "average_return": -0.006479916773916169,
+          "median_return": -0.00975609756097561,
+          "cumulative_return": -0.5271969239068205,
+          "max_drawdown": -0.528059584652444,
+          "profit_factor": 0.5689605575088603
         }
       },
       "standard": {
-        "signals": 1642,
-        "trades": 1245,
-        "triggered": 1245,
-        "untriggered": 397,
+        "signals": 1644,
+        "trades": 1249,
+        "triggered": 1249,
+        "untriggered": 395,
         "unresolved": 0,
-        "win_rate": 0.3606425702811245,
-        "average_return": -0.00973531601631836,
-        "median_return": -0.015125862068965518,
-        "cumulative_return": -0.6453286233865754,
-        "max_drawdown": -0.645798226480603,
-        "profit_factor": 0.506050192203934,
+        "win_rate": 0.35948759007205766,
+        "average_return": -0.009782218953135805,
+        "median_return": -0.014972154779969693,
+        "cumulative_return": -0.6474710494643827,
+        "max_drawdown": -0.6474710494643827,
+        "profit_factor": 0.5034890169949572,
         "signal_days": 100,
         "long": {
           "signals": 892,
-          "trades": 693,
-          "triggered": 693,
-          "untriggered": 199,
+          "trades": 698,
+          "triggered": 698,
+          "untriggered": 194,
           "unresolved": 0,
-          "win_rate": 0.38961038961038963,
-          "average_return": -0.00894324696347754,
-          "median_return": -0.01636201201201201,
-          "cumulative_return": -0.6522992071894331,
-          "max_drawdown": -0.6557124355357555,
-          "profit_factor": 0.5770069060445236
+          "win_rate": 0.38968481375358166,
+          "average_return": -0.008955168094611433,
+          "median_return": -0.016177480779615266,
+          "cumulative_return": -0.6558318256651448,
+          "max_drawdown": -0.6558318256651448,
+          "profit_factor": 0.577301439742025
         },
         "short": {
-          "signals": 750,
-          "trades": 552,
-          "triggered": 552,
-          "untriggered": 198,
+          "signals": 752,
+          "trades": 551,
+          "triggered": 551,
+          "untriggered": 201,
           "unresolved": 0,
-          "win_rate": 0.3242753623188406,
-          "average_return": -0.010729707055482584,
-          "median_return": -0.014292011795328009,
-          "cumulative_return": -0.6877525498836643,
-          "max_drawdown": -0.6877525498836643,
-          "profit_factor": 0.40088502754464694
+          "win_rate": 0.32123411978221417,
+          "average_return": -0.010829916773916157,
+          "median_return": -0.01410609756097561,
+          "cumulative_return": -0.6899259939335811,
+          "max_drawdown": -0.6899259939335811,
+          "profit_factor": 0.39233806994561005
         }
       },
       "stress": {
-        "signals": 1642,
-        "trades": 1245,
-        "triggered": 1245,
-        "untriggered": 397,
+        "signals": 1644,
+        "trades": 1249,
+        "triggered": 1249,
+        "untriggered": 395,
         "unresolved": 0,
-        "win_rate": 0.3493975903614458,
-        "average_return": -0.010735316016318322,
-        "median_return": -0.01612586206896552,
-        "cumulative_return": -0.6794347450582559,
-        "max_drawdown": -0.6795391533578141,
-        "profit_factor": 0.4725663996898681,
+        "win_rate": 0.3482786228983187,
+        "average_return": -0.010782218953135761,
+        "median_return": -0.015972154779969692,
+        "cumulative_return": -0.6813730856485372,
+        "max_drawdown": -0.6813730856485372,
+        "profit_factor": 0.4701041624035827,
         "signal_days": 100,
         "long": {
           "signals": 892,
-          "trades": 693,
-          "triggered": 693,
-          "untriggered": 199,
+          "trades": 698,
+          "triggered": 698,
+          "untriggered": 194,
           "unresolved": 0,
-          "win_rate": 0.37806637806637805,
-          "average_return": -0.009943246963477544,
-          "median_return": -0.017362012012012012,
-          "cumulative_return": -0.6847994322537172,
-          "max_drawdown": -0.6875842710640228,
-          "profit_factor": 0.5430232448874749
+          "win_rate": 0.37822349570200575,
+          "average_return": -0.009955168094611437,
+          "median_return": -0.017177480779615263,
+          "cumulative_return": -0.6880050245842433,
+          "max_drawdown": -0.6880050245842433,
+          "profit_factor": 0.5433739832714548
         },
         "short": {
-          "signals": 750,
-          "trades": 552,
-          "triggered": 552,
-          "untriggered": 198,
+          "signals": 752,
+          "trades": 551,
+          "triggered": 551,
+          "untriggered": 201,
           "unresolved": 0,
-          "win_rate": 0.3134057971014493,
-          "average_return": -0.011729707055482574,
-          "median_return": -0.015292011795328008,
-          "cumulative_return": -0.7166850552173047,
-          "max_drawdown": -0.7166850552173047,
-          "profit_factor": 0.36903571732131357
+          "win_rate": 0.3103448275862069,
+          "average_return": -0.011829916773916151,
+          "median_return": -0.015106097560975609,
+          "cumulative_return": -0.718659092379895,
+          "max_drawdown": -0.718659092379895,
+          "profit_factor": 0.36075892167956014
         }
       }
     },
@@ -233,15 +236,15 @@
     },
     "portfolio_standard": {
       "initial_capital": 1000000.0,
-      "final_capital": 439585.14950000006,
-      "total_return": -0.5604148505,
-      "net_return": -0.5604148505,
-      "max_drawdown": -0.5604148505,
+      "final_capital": 443164.7749999998,
+      "total_return": -0.5568352250000002,
+      "net_return": -0.5568352250000002,
+      "max_drawdown": -0.5568352250000002,
       "peak_positions": 1,
       "open_positions": 0,
-      "gross_pnl": -331729.9999999999,
-      "net_pnl": -560414.8504999998,
-      "costs": 228684.8504999999,
+      "gross_pnl": -326269.99999999994,
+      "net_pnl": -556835.2249999999,
+      "costs": 230565.22499999992,
       "realized_only_equity": true,
       "model": {
         "risk_per_trade": 0.005,
@@ -253,20 +256,20 @@
       },
       "event_order": "existing_exits_then_priority_entries_then_same_day_exits",
       "exposure": {
-        "peak_notional": 196000.0,
-        "peak_fraction_of_initial_capital": 0.196,
+        "peak_notional": 198500.0,
+        "peak_fraction_of_initial_capital": 0.1985,
         "by_direction": {
           "long": {
             "peak_notional": 196000.0,
-            "realized_trades": 307,
-            "gross_pnl": -136780.00000000006,
-            "net_pnl": -255605.60050000018
+            "realized_trades": 309,
+            "gross_pnl": -132070.0000000001,
+            "net_pnl": -251588.77300000013
           },
           "short": {
-            "peak_notional": 190560.0,
+            "peak_notional": 198500.0,
             "realized_trades": 252,
-            "gross_pnl": -194950.00000000003,
-            "net_pnl": -304809.2499999998
+            "gross_pnl": -194200.00000000003,
+            "net_pnl": -305246.452
           }
         }
       },
@@ -301,168 +304,168 @@
     "baseline": {
       "train": {
         "gross": {
-          "signals": 398,
+          "signals": 396,
           "trades": 294,
           "win_rate": 0.40816326530612246,
-          "average_return": -0.003353832059760592,
+          "average_return": -0.0035509541813902217,
           "median_return": -0.006853162566003871,
-          "cumulative_return": -0.24410658319963308,
-          "max_drawdown": -0.27230686877509314,
-          "profit_factor": 0.7922692060631557,
+          "cumulative_return": -0.26547468439940003,
+          "max_drawdown": -0.27516056732891603,
+          "profit_factor": 0.7816361300224139,
           "signal_days": 70,
-          "average_signal_batch_return": -0.0038218893410581316,
-          "cumulative_signal_batch_metric": -0.24410658319963308
+          "average_signal_batch_return": -0.004235845796480356,
+          "cumulative_signal_batch_metric": -0.26547468439940003
         },
         "standard": {
-          "signals": 398,
+          "signals": 396,
           "trades": 294,
           "win_rate": 0.38095238095238093,
-          "average_return": -0.007703832059760591,
+          "average_return": -0.007900954181390219,
           "median_return": -0.01120316256600387,
-          "cumulative_return": -0.44118500400247596,
-          "max_drawdown": -0.4533938651869639,
-          "profit_factor": 0.589370129757717,
+          "cumulative_return": -0.457049283268842,
+          "max_drawdown": -0.457915155343256,
+          "profit_factor": 0.5814632041259786,
           "signal_days": 70,
-          "average_signal_batch_return": -0.008109746483915272,
-          "cumulative_signal_batch_metric": -0.44118500400247596
+          "average_signal_batch_return": -0.008523702939337496,
+          "cumulative_signal_batch_metric": -0.457049283268842
         },
         "stress": {
-          "signals": 398,
+          "signals": 396,
           "trades": 294,
           "win_rate": 0.36054421768707484,
-          "average_return": -0.008703832059760592,
+          "average_return": -0.008900954181390221,
           "median_return": -0.01220316256600387,
-          "cumulative_return": -0.47877233613949166,
-          "max_drawdown": -0.48884484438222897,
-          "profit_factor": 0.5510698258854089,
+          "cumulative_return": -0.4935840544868144,
+          "max_drawdown": -0.4935840544868144,
+          "profit_factor": 0.5436459151517008,
           "signal_days": 70,
-          "average_signal_batch_return": -0.009095460769629558,
-          "cumulative_signal_batch_metric": -0.47877233613949166
+          "average_signal_batch_return": -0.009509417225051784,
+          "cumulative_signal_batch_metric": -0.4935840544868144
         }
       },
       "test": {
         "gross": {
-          "signals": 132,
-          "trades": 100,
-          "win_rate": 0.45,
-          "average_return": -0.003794881833710335,
-          "median_return": -0.00667210621963427,
-          "cumulative_return": -0.22515047402984723,
-          "max_drawdown": -0.24387581311468132,
-          "profit_factor": 0.7916782861617317,
+          "signals": 139,
+          "trades": 107,
+          "win_rate": 0.45794392523364486,
+          "average_return": -0.002837042689120137,
+          "median_return": -0.006564551422319412,
+          "cumulative_return": -0.216215375362936,
+          "max_drawdown": -0.2438758131146812,
+          "profit_factor": 0.8385026053330891,
           "signal_days": 30,
-          "average_signal_batch_return": -0.007932609984754264,
-          "cumulative_signal_batch_metric": -0.22515047402984723
+          "average_signal_batch_return": -0.007549737406875242,
+          "cumulative_signal_batch_metric": -0.216215375362936
         },
         "standard": {
-          "signals": 132,
-          "trades": 100,
-          "win_rate": 0.43,
-          "average_return": -0.008144881833710337,
-          "median_return": -0.01102210621963427,
-          "cumulative_return": -0.31798444418925986,
-          "max_drawdown": -0.33096158289010624,
-          "profit_factor": 0.605541084248621,
+          "signals": 139,
+          "trades": 107,
+          "win_rate": 0.42990654205607476,
+          "average_return": -0.007187042689120136,
+          "median_return": -0.010914551422319412,
+          "cumulative_return": -0.3100853547083181,
+          "max_drawdown": -0.3253814290834167,
+          "profit_factor": 0.6401992285856363,
           "signal_days": 30,
-          "average_signal_batch_return": -0.012137609984754265,
-          "cumulative_signal_batch_metric": -0.31798444418925986
+          "average_signal_batch_return": -0.011754737406875241,
+          "cumulative_signal_batch_metric": -0.3100853547083181
         },
         "stress": {
-          "signals": 132,
-          "trades": 100,
-          "win_rate": 0.4,
-          "average_return": -0.009144881833710334,
-          "median_return": -0.01202210621963427,
-          "cumulative_return": -0.3377549077648857,
-          "max_drawdown": -0.34971795270539896,
-          "profit_factor": 0.5693711678126971,
+          "signals": 139,
+          "trades": 107,
+          "win_rate": 0.40186915887850466,
+          "average_return": -0.008187042689120134,
+          "median_return": -0.011914551422319411,
+          "cumulative_return": -0.3300770574794998,
+          "max_drawdown": -0.3436323954146503,
+          "profit_factor": 0.6018335329479314,
           "signal_days": 30,
-          "average_signal_batch_return": -0.013104276651420933,
-          "cumulative_signal_batch_metric": -0.3377549077648857
+          "average_signal_batch_return": -0.012721404073541909,
+          "cumulative_signal_batch_metric": -0.3300770574794998
         }
       }
     },
     "candidate": {
       "train": {
         "gross": {
-          "signals": 398,
+          "signals": 396,
           "trades": 294,
           "win_rate": 0.40816326530612246,
-          "average_return": -0.003353832059760592,
+          "average_return": -0.0035509541813902217,
           "median_return": -0.006853162566003871,
-          "cumulative_return": -0.24410658319963308,
-          "max_drawdown": -0.27230686877509314,
-          "profit_factor": 0.7922692060631557,
+          "cumulative_return": -0.26547468439940003,
+          "max_drawdown": -0.27516056732891603,
+          "profit_factor": 0.7816361300224139,
           "signal_days": 70,
-          "average_signal_batch_return": -0.0038218893410581316,
-          "cumulative_signal_batch_metric": -0.24410658319963308
+          "average_signal_batch_return": -0.004235845796480356,
+          "cumulative_signal_batch_metric": -0.26547468439940003
         },
         "standard": {
-          "signals": 398,
+          "signals": 396,
           "trades": 294,
           "win_rate": 0.38095238095238093,
-          "average_return": -0.007703832059760591,
+          "average_return": -0.007900954181390219,
           "median_return": -0.01120316256600387,
-          "cumulative_return": -0.44118500400247596,
-          "max_drawdown": -0.4533938651869639,
-          "profit_factor": 0.589370129757717,
+          "cumulative_return": -0.457049283268842,
+          "max_drawdown": -0.457915155343256,
+          "profit_factor": 0.5814632041259786,
           "signal_days": 70,
-          "average_signal_batch_return": -0.008109746483915272,
-          "cumulative_signal_batch_metric": -0.44118500400247596
+          "average_signal_batch_return": -0.008523702939337496,
+          "cumulative_signal_batch_metric": -0.457049283268842
         },
         "stress": {
-          "signals": 398,
+          "signals": 396,
           "trades": 294,
           "win_rate": 0.36054421768707484,
-          "average_return": -0.008703832059760592,
+          "average_return": -0.008900954181390221,
           "median_return": -0.01220316256600387,
-          "cumulative_return": -0.47877233613949166,
-          "max_drawdown": -0.48884484438222897,
-          "profit_factor": 0.5510698258854089,
+          "cumulative_return": -0.4935840544868144,
+          "max_drawdown": -0.4935840544868144,
+          "profit_factor": 0.5436459151517008,
           "signal_days": 70,
-          "average_signal_batch_return": -0.009095460769629558,
-          "cumulative_signal_batch_metric": -0.47877233613949166
+          "average_signal_batch_return": -0.009509417225051784,
+          "cumulative_signal_batch_metric": -0.4935840544868144
         }
       },
       "test": {
         "gross": {
-          "signals": 132,
-          "trades": 100,
-          "win_rate": 0.45,
-          "average_return": -0.003794881833710335,
-          "median_return": -0.00667210621963427,
-          "cumulative_return": -0.22515047402984723,
-          "max_drawdown": -0.24387581311468132,
-          "profit_factor": 0.7916782861617317,
+          "signals": 139,
+          "trades": 107,
+          "win_rate": 0.45794392523364486,
+          "average_return": -0.002837042689120137,
+          "median_return": -0.006564551422319412,
+          "cumulative_return": -0.216215375362936,
+          "max_drawdown": -0.2438758131146812,
+          "profit_factor": 0.8385026053330891,
           "signal_days": 30,
-          "average_signal_batch_return": -0.007932609984754264,
-          "cumulative_signal_batch_metric": -0.22515047402984723
+          "average_signal_batch_return": -0.007549737406875242,
+          "cumulative_signal_batch_metric": -0.216215375362936
         },
         "standard": {
-          "signals": 132,
-          "trades": 100,
-          "win_rate": 0.43,
-          "average_return": -0.008144881833710337,
-          "median_return": -0.01102210621963427,
-          "cumulative_return": -0.31798444418925986,
-          "max_drawdown": -0.33096158289010624,
-          "profit_factor": 0.605541084248621,
+          "signals": 139,
+          "trades": 107,
+          "win_rate": 0.42990654205607476,
+          "average_return": -0.007187042689120136,
+          "median_return": -0.010914551422319412,
+          "cumulative_return": -0.3100853547083181,
+          "max_drawdown": -0.3253814290834167,
+          "profit_factor": 0.6401992285856363,
           "signal_days": 30,
-          "average_signal_batch_return": -0.012137609984754265,
-          "cumulative_signal_batch_metric": -0.31798444418925986
+          "average_signal_batch_return": -0.011754737406875241,
+          "cumulative_signal_batch_metric": -0.3100853547083181
         },
         "stress": {
-          "signals": 132,
-          "trades": 100,
-          "win_rate": 0.4,
-          "average_return": -0.009144881833710334,
-          "median_return": -0.01202210621963427,
-          "cumulative_return": -0.3377549077648857,
-          "max_drawdown": -0.34971795270539896,
-          "profit_factor": 0.5693711678126971,
+          "signals": 139,
+          "trades": 107,
+          "win_rate": 0.40186915887850466,
+          "average_return": -0.008187042689120134,
+          "median_return": -0.011914551422319411,
+          "cumulative_return": -0.3300770574794998,
+          "max_drawdown": -0.3436323954146503,
+          "profit_factor": 0.6018335329479314,
           "signal_days": 30,
-          "average_signal_batch_return": -0.013104276651420933,
-          "cumulative_signal_batch_metric": -0.3377549077648857
+          "average_signal_batch_return": -0.012721404073541909,
+          "cumulative_signal_batch_metric": -0.3300770574794998
         }
       }
     }
@@ -472,7 +475,7 @@
     "execution_model": "next_day_intraday_forced_close_v1",
     "cost_validated": false,
     "activated_on": "2026-10-16",
-    "forward_signal_days": 27,
+    "forward_signal_days": 28,
     "minimum_forward_signal_days": 20,
     "status": "eligible_for_new_version",
     "not_holdout_reuse": true,
@@ -482,7 +485,7 @@
       "short_enabled": true,
       "volume_growth_min": 20
     },
-    "last_observed_date": "2026-12-18",
+    "last_observed_date": "2026-12-21",
     "pending_candidate": null
   },
   "v2_analysis": {
@@ -521,20 +524,20 @@
         "passed": false,
         "holdout": {
           "standard": {
-            "trades": 2,
-            "win_rate": 0.5,
-            "average_return": -0.0036736885438720893,
-            "profit_factor": 0.6194501342366736,
-            "max_drawdown": -0.01930726495726498,
-            "cumulative_return": -0.007578289811700167
+            "trades": 3,
+            "win_rate": 0.3333333333333333,
+            "average_return": -0.0063866878849694435,
+            "profit_factor": 0.38431576155034575,
+            "max_drawdown": -0.030891880855019815,
+            "cumulative_return": -0.019301456416603635
           },
           "stress": {
-            "trades": 2,
-            "win_rate": 0.5,
-            "average_return": -0.00467368854387209,
-            "profit_factor": 0.5397028055026134,
-            "max_drawdown": -0.02030726495726498,
-            "cumulative_return": -0.00956994243461251
+            "trades": 3,
+            "win_rate": 0.3333333333333333,
+            "average_return": -0.007386687884969444,
+            "profit_factor": 0.3309149731525681,
+            "max_drawdown": -0.032859760903495294,
+            "cumulative_return": -0.022260012328896184
           }
         }
       }
@@ -557,41 +560,97 @@
   },
   "today_result": {
     "status": "complete",
-    "signal_date": "2026-12-17",
-    "trade_date": "2026-12-18",
-    "signals": 3,
-    "triggered": 1,
-    "untriggered": 2,
+    "signal_date": "2026-12-18",
+    "trade_date": "2026-12-21",
+    "signals": 10,
+    "triggered": 9,
+    "untriggered": 1,
     "unresolved": 0,
     "standard": {
       "cost_rate": 0.00435,
-      "average_return": 0.019396701846965698,
-      "profit_factor": null
+      "average_return": 0.0032146087089196607,
+      "profit_factor": 1.2298386032543915
     },
     "items": [
       {
-        "code": "2344",
-        "name": "華邦電",
-        "direction": "long",
-        "status": "untriggered",
-        "exit_reason": null,
-        "net_return_standard": null
-      },
-      {
-        "code": "3036",
-        "name": "文曄",
+        "code": "2464",
+        "name": "盟立",
         "direction": "long",
         "status": "triggered",
         "exit_reason": "forced_close",
-        "net_return_standard": 0.019396701846965698
+        "net_return_standard": -0.029287655860349128
       },
       {
-        "code": "8070",
-        "name": "長華*",
+        "code": "6285",
+        "name": "啟碁",
+        "direction": "long",
+        "status": "triggered",
+        "exit_reason": "target1",
+        "net_return_standard": 0.016172388059701493
+      },
+      {
+        "code": "3105",
+        "name": "穩懋",
+        "direction": "long",
+        "status": "triggered",
+        "exit_reason": "forced_close",
+        "net_return_standard": -0.06441493506493506
+      },
+      {
+        "code": "8050",
+        "name": "廣積",
+        "direction": "long",
+        "status": "triggered",
+        "exit_reason": "target1",
+        "net_return_standard": 0.06231666666666675
+      },
+      {
+        "code": "2049",
+        "name": "上銀",
+        "direction": "long",
+        "status": "triggered",
+        "exit_reason": "target1",
+        "net_return_standard": 0.07104118065433854
+      },
+      {
+        "code": "2880",
+        "name": "華南金",
+        "direction": "short",
+        "status": "triggered",
+        "exit_reason": "forced_close",
+        "net_return_standard": 0.005278610729023423
+      },
+      {
+        "code": "2886",
+        "name": "兆豐金",
+        "direction": "short",
+        "status": "triggered",
+        "exit_reason": "stop",
+        "net_return_standard": -0.018940347923681385
+      },
+      {
+        "code": "2891",
+        "name": "中信金",
         "direction": "short",
         "status": "untriggered",
         "exit_reason": null,
         "net_return_standard": null
+      },
+      {
+        "code": "1802",
+        "name": "台玻",
+        "direction": "short",
+        "status": "triggered",
+        "exit_reason": "forced_close",
+        "net_return_standard": -0.011812686567164152
+      },
+      {
+        "code": "2890",
+        "name": "永豐金",
+        "direction": "short",
+        "status": "triggered",
+        "exit_reason": "forced_close",
+        "net_return_standard": -0.0014217423133235305
       }
     ]
   },
@@ -603,11 +662,11 @@
   },
   "market_history": {
     "status": "ok",
-    "snapshot_id": "2026-12-18:post_close",
+    "snapshot_id": "2026-12-22:morning_backup",
     "regime": {
-      "snapshot_count": 19,
+      "snapshot_count": 20,
       "first": "2026-10-17T23:32:49+00:00",
-      "last": "2026-12-18T15:00:31+00:00",
+      "last": "2026-12-22T04:08:34+00:00",
       "first_snapshot": {
         "snapshot_id": "2026-10-18:morning_backup",
         "fetched_at": "2026-10-17T23:32:49+00:00",
@@ -615,57 +674,57 @@
         "phase": "morning_backup"
       },
       "last_snapshot": {
-        "snapshot_id": "2026-12-18:post_close",
-        "fetched_at": "2026-12-18T15:00:31+00:00",
-        "market_date": "2026-12-18",
-        "phase": "post_close"
+        "snapshot_id": "2026-12-22:morning_backup",
+        "fetched_at": "2026-12-22T04:08:34+00:00",
+        "market_date": "2026-12-22",
+        "phase": "morning_backup"
       },
       "bias_counts": {
         "偏多": 8,
         "中性": 0,
-        "偏空": 11
+        "偏空": 12
       },
       "latest": {
-        "snapshot_id": "2026-12-18:post_close",
-        "fetched_at": "2026-12-18T15:00:31+00:00",
-        "market_date": "2026-12-18",
-        "phase": "post_close",
+        "snapshot_id": "2026-12-22:morning_backup",
+        "fetched_at": "2026-12-22T04:08:34+00:00",
+        "market_date": "2026-12-22",
+        "phase": "morning_backup",
         "scenario": {
-          "bias": "偏多",
-          "positive": 3,
-          "negative": 0,
-          "basis": "TX / UNF / SXF 上漲 3、下跌 0；僅供情境參考，不加入策略分數"
+          "bias": "偏空",
+          "positive": 0,
+          "negative": 3,
+          "basis": "TX / UNF / SXF 上漲 0、下跌 3；僅供情境參考，不加入策略分數"
         },
         "products": {
           "TX": {
-            "price": 38983.0,
-            "updown": 254.0,
-            "change_pct": 0.6558392935526349,
-            "volume": 18454
+            "price": 39880.0,
+            "updown": -12.0,
+            "change_pct": -0.030081219292088637,
+            "volume": 24089
           },
           "ZEF": {
-            "price": 2435.0,
-            "updown": 24.05,
-            "change_pct": 0.9975320931582987,
-            "volume": 99
+            "price": 2492.5,
+            "updown": -2.55,
+            "change_pct": -0.10220236067413477,
+            "volume": 194
           },
           "CDF": {
-            "price": 2150.0,
-            "updown": 15.0,
-            "change_pct": 0.702576112412178,
-            "volume": 1192
+            "price": 2201.0,
+            "updown": -10.0,
+            "change_pct": -0.45228403437358666,
+            "volume": 1415
           },
           "UNF": {
-            "price": 27299.0,
-            "updown": 149.0,
-            "change_pct": 0.5488029465930019,
-            "volume": 15
+            "price": 28168.0,
+            "updown": -227.0,
+            "change_pct": -0.799436520514175,
+            "volume": 154
           },
           "SXF": {
-            "price": 9930.0,
-            "updown": 150.0,
-            "change_pct": 1.5337423312883436,
-            "volume": 2
+            "price": 10200.0,
+            "updown": -100.0,
+            "change_pct": -0.9708737864077669,
+            "volume": 13
           }
         }
       },
@@ -676,168 +735,71 @@
     "affects_stock_scores": false,
     "history_snapshot": {
       "status": "ok",
-      "snapshot_id": "2026-12-18:post_close"
+      "snapshot_id": "2026-12-22:morning_backup"
     }
-  },
-  "started_at": "2026-12-21T10:34:00+08:00",
-  "completed_at": "2026-12-21T10:34:25+08:00",
-  "status": "success",
-  "run_mode": "market_closed_carry_forward",
-  "market_session": {
-    "status": "paused_no_new_official_session",
-    "requested_date": "2026-12-21",
-    "latest_official_date": "2026-12-18",
-    "notice": "2026-12-21 官方尚無新交易日資料；沿用 2026-12-18 觀察資料並暫停執行。"
-  },
-  "execution_eligibility": {
-    "version": "official-day-trade-v1",
-    "source_date": "2026-12-18",
-    "requested_date": "2026-12-21",
-    "execution_for_signal_date": "paused_no_new_official_session",
-    "enforced": true,
-    "score_effect": "none",
-    "eligible_count": 0,
-    "filtered_count": 10,
-    "filtered_out": [
-      {
-        "code": "2464",
-        "name": "盟立",
-        "direction": "long",
-        "reason": "no_new_official_session",
-        "source_date": "2026-12-18"
-      },
-      {
-        "code": "6285",
-        "name": "啟碁",
-        "direction": "long",
-        "reason": "no_new_official_session",
-        "source_date": "2026-12-18"
-      },
-      {
-        "code": "3105",
-        "name": "穩懋",
-        "direction": "long",
-        "reason": "no_new_official_session",
-        "source_date": "2026-12-18"
-      },
-      {
-        "code": "8050",
-        "name": "廣積",
-        "direction": "long",
-        "reason": "no_new_official_session",
-        "source_date": "2026-12-18"
-      },
-      {
-        "code": "2049",
-        "name": "上銀",
-        "direction": "long",
-        "reason": "no_new_official_session",
-        "source_date": "2026-12-18"
-      },
-      {
-        "code": "2880",
-        "name": "華南金",
-        "direction": "short",
-        "reason": "no_new_official_session",
-        "source_date": "2026-12-18"
-      },
-      {
-        "code": "2886",
-        "name": "兆豐金",
-        "direction": "short",
-        "reason": "no_new_official_session",
-        "source_date": "2026-12-18"
-      },
-      {
-        "code": "2891",
-        "name": "中信金",
-        "direction": "short",
-        "reason": "no_new_official_session",
-        "source_date": "2026-12-18"
-      },
-      {
-        "code": "1802",
-        "name": "台玻",
-        "direction": "short",
-        "reason": "no_new_official_session",
-        "source_date": "2026-12-18"
-      },
-      {
-        "code": "2890",
-        "name": "永豐金",
-        "direction": "short",
-        "reason": "no_new_official_session",
-        "source_date": "2026-12-18"
-      }
-    ],
-    "sources": [
-      "https://www.twse.com.tw/rwd/zh/dayTrading/TWTB4U",
-      "https://www.tpex.org.tw/openapi/v1/tpex_securities"
-    ],
-    "notice": "官方兩市場未同時提供新交易日資料；沿用觀察資料並暫停所有可執行訊號。"
   },
   "health": {
     "overall": "ok",
-    "generated_at": "2026-12-21T10:34:25+08:00",
+    "generated_at": "2026-12-22T12:08:35+08:00",
     "sources": {
       "daily_status": {
         "status": "ok",
         "message": "可正常讀取",
-        "date": "2026-12-18"
+        "date": "2026-12-21"
       },
       "latest": {
         "status": "ok",
         "message": "可正常讀取",
-        "date": "2026-12-18"
+        "date": "2026-12-21"
       },
       "backtest_100d": {
         "status": "ok",
         "message": "可正常讀取",
-        "date": "2026-12-17"
+        "date": "2026-12-18"
       },
       "strategy_registry": {
         "status": "ok",
         "message": "可正常讀取",
-        "date": "2026-12-18"
+        "date": "2026-12-21"
       },
       "market_regime": {
         "status": "ok",
         "message": "可正常讀取",
-        "date": "2026-12-18T15:00:31+00:00"
+        "date": "2026-12-22T04:08:34+00:00"
       }
     },
-    "latest_data_date": "2026-12-18",
+    "latest_data_date": "2026-12-21",
     "market_session": {
       "status": "paused_no_new_official_session",
-      "requested_date": "2026-12-21",
-      "latest_official_date": "2026-12-18",
-      "notice": "2026-12-21 官方尚無新交易日資料；沿用 2026-12-18 觀察資料並暫停執行。"
+      "requested_date": "2026-12-22",
+      "latest_official_date": "2026-12-21",
+      "notice": "2026-12-22 官方尚無新交易日資料；沿用 2026-12-21 觀察資料並暫停執行。"
     },
     "pipeline": {
       "status": "success",
-      "completed_at": "2026-12-21T10:34:25+08:00",
-      "data_date": "2026-12-18",
+      "completed_at": "2026-12-22T12:08:35+08:00",
+      "data_date": "2026-12-21",
       "freshness": "paused"
     },
     "strategy": {
       "version": 2,
       "activated_on": "2026-10-16",
-      "forward_signal_days": 27,
+      "forward_signal_days": 28,
       "minimum_forward_signal_days": 20,
-      "progress": "27/20",
+      "progress": "28/20",
       "status": "eligible_for_new_version"
     },
     "universe": {
       "total": 100,
-      "selected": 10
+      "selected": 3
     },
     "night_market": {
-      "count": 19,
+      "count": 20,
       "threshold": 60,
-      "remaining": 41
+      "remaining": 40
     },
     "desktop_version": "2026.12.03.1",
-    "next_update": "2026-12-22T06:30:00+08:00",
+    "next_update": "2026-12-23T06:30:00+08:00",
     "recent_error": null
   }
 }
