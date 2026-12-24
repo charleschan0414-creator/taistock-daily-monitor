@@ -1,7 +1,7 @@
 {
-  "snapshot_count": 21,
+  "snapshot_count": 22,
   "first": "2026-10-17T23:32:49+00:00",
-  "last": "2026-12-22T15:52:17+00:00",
+  "last": "2026-12-24T15:43:36+00:00",
   "first_snapshot": {
     "snapshot_id": "2026-10-18:morning_backup",
     "fetched_at": "2026-10-17T23:32:49+00:00",
@@ -9,57 +9,57 @@
     "phase": "morning_backup"
   },
   "last_snapshot": {
-    "snapshot_id": "2026-12-22:post_close",
-    "fetched_at": "2026-12-22T15:52:17+00:00",
-    "market_date": "2026-12-22",
+    "snapshot_id": "2026-12-24:post_close",
+    "fetched_at": "2026-12-24T15:43:36+00:00",
+    "market_date": "2026-12-24",
     "phase": "post_close"
   },
   "bias_counts": {
-    "偏多": 8,
+    "偏多": 9,
     "中性": 0,
     "偏空": 13
   },
   "latest": {
-    "snapshot_id": "2026-12-22:post_close",
-    "fetched_at": "2026-12-22T15:52:17+00:00",
-    "market_date": "2026-12-22",
+    "snapshot_id": "2026-12-24:post_close",
+    "fetched_at": "2026-12-24T15:43:36+00:00",
+    "market_date": "2026-12-24",
     "phase": "post_close",
     "scenario": {
-      "bias": "偏空",
-      "positive": 0,
-      "negative": 3,
-      "basis": "TX / UNF / SXF 上漲 0、下跌 3；僅供情境參考，不加入策略分數"
+      "bias": "偏多",
+      "positive": 3,
+      "negative": 0,
+      "basis": "TX / UNF / SXF 上漲 3、下跌 0；僅供情境參考，不加入策略分數"
     },
     "products": {
       "TX": {
-        "price": 38335.0,
-        "updown": -591.0,
-        "change_pct": -1.5182654267070852,
-        "volume": 26414
+        "price": 38530.0,
+        "updown": 243.0,
+        "change_pct": 0.6346801786507169,
+        "volume": 12467
       },
       "ZEF": {
-        "price": 2384.8,
-        "updown": -33.35,
-        "change_pct": -1.3791534851022476,
-        "volume": 199
+        "price": 2401.95,
+        "updown": 18.35,
+        "change_pct": 0.769843933545897,
+        "volume": 39
       },
       "CDF": {
-        "price": 2126.0,
-        "updown": -29.0,
-        "change_pct": -1.345707656612529,
-        "volume": 1623
+        "price": 2146.0,
+        "updown": 15.0,
+        "change_pct": 0.7038948850305021,
+        "volume": 616
       },
       "UNF": {
-        "price": 27840.0,
-        "updown": -249.0,
-        "change_pct": -0.8864680123891916,
-        "volume": 88
+        "price": 28375.0,
+        "updown": 153.0,
+        "change_pct": 0.5421302529941181,
+        "volume": 62
       },
       "SXF": {
-        "price": 9600.0,
-        "updown": -390.0,
-        "change_pct": -3.903903903903904,
-        "volume": 12
+        "price": 9950.0,
+        "updown": 64.0,
+        "change_pct": 0.6473801335221525,
+        "volume": 4
       }
     }
   },

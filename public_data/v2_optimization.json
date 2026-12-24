@@ -8,13 +8,13 @@
     "selection_objective": "standard net average return, then cumulative return, PF, drawdown, trades"
   },
   "train_dates": {
-    "from": "2026-07-28",
-    "to": "2026-11-09",
+    "from": "2026-07-30",
+    "to": "2026-11-11",
     "days": 70
   },
   "holdout_dates": {
-    "from": "2026-11-10",
-    "to": "2026-12-21",
+    "from": "2026-11-12",
+    "to": "2026-12-23",
     "days": 30
   },
   "costs": {
@@ -62,91 +62,91 @@
   "directions": {
     "long": {
       "selected_parameters": {
-        "score_min": 90,
-        "volume_rank_max": 20,
-        "volume_growth_min": 20,
-        "ma5_distance_max": 3,
+        "score_min": 80,
+        "volume_rank_max": 50,
+        "volume_growth_min": 100,
+        "ma5_distance_max": 20,
         "daily_limit": 3
       },
       "selection": {
         "standard": {
-          "trades": 0,
-          "win_rate": 0.0,
-          "average_return": 0.0,
-          "profit_factor": null,
-          "max_drawdown": 0.0,
-          "cumulative_return": 0.0
+          "trades": 54,
+          "win_rate": 0.42592592592592593,
+          "average_return": 0.0002900934326760169,
+          "profit_factor": 1.0182283953440803,
+          "max_drawdown": -0.10053695043414645,
+          "cumulative_return": 0.13307759945909714
         },
         "stress": {
-          "trades": 0,
-          "win_rate": 0.0,
-          "average_return": 0.0,
-          "profit_factor": null,
-          "max_drawdown": 0.0,
-          "cumulative_return": 0.0
+          "trades": 54,
+          "win_rate": 0.4074074074074074,
+          "average_return": -0.0007099065673239832,
+          "profit_factor": 0.9569754360620049,
+          "max_drawdown": -0.10601631252179045,
+          "cumulative_return": 0.09310464920418737
         }
       },
       "holdout": {
         "standard": {
-          "trades": 0,
-          "win_rate": 0.0,
-          "average_return": 0.0,
-          "profit_factor": null,
-          "max_drawdown": 0.0,
-          "cumulative_return": 0.0
+          "trades": 14,
+          "win_rate": 0.5,
+          "average_return": -0.00348981659905014,
+          "profit_factor": 0.8558570744271039,
+          "max_drawdown": -0.16360440741450122,
+          "cumulative_return": -0.029028121589465772
         },
         "stress": {
-          "trades": 0,
-          "win_rate": 0.0,
-          "average_return": 0.0,
-          "profit_factor": null,
-          "max_drawdown": 0.0,
-          "cumulative_return": 0.0
+          "trades": 14,
+          "win_rate": 0.42857142857142855,
+          "average_return": -0.004489816599050138,
+          "profit_factor": 0.8183608058767613,
+          "max_drawdown": -0.17209023453453698,
+          "cumulative_return": -0.041620382390641475
         }
       },
       "activation_checks": {
         "standard_profit_factor_at_least_1_3": false,
         "standard_average_return_above_0": false,
         "holdout_trades_at_least_30": false,
-        "standard_max_drawdown_at_least_minus_0_10": true,
-        "rolling_20_signal_day_windows": false
+        "standard_max_drawdown_at_least_minus_0_10": false,
+        "rolling_20_signal_day_windows": true
       },
       "rolling_20_signal_day_checks": {
         "window_days": 20,
         "required_profitable_windows": 2,
         "windows": [
           {
-            "from": "2026-11-20",
-            "to": "2026-12-17",
-            "days": 20,
-            "trades": 0,
-            "profit_factor": null,
-            "data_sufficient": false,
-            "profit_factor_above_1": false
-          },
-          {
-            "from": "2026-11-23",
-            "to": "2026-12-18",
-            "days": 20,
-            "trades": 0,
-            "profit_factor": null,
-            "data_sufficient": false,
-            "profit_factor_above_1": false
-          },
-          {
             "from": "2026-11-24",
             "to": "2026-12-21",
             "days": 20,
-            "trades": 0,
-            "profit_factor": null,
-            "data_sufficient": false,
+            "trades": 6,
+            "profit_factor": 0.8499039958973603,
+            "data_sufficient": true,
             "profit_factor_above_1": false
+          },
+          {
+            "from": "2026-11-25",
+            "to": "2026-12-22",
+            "days": 20,
+            "trades": 7,
+            "profit_factor": 1.2314128916588705,
+            "data_sufficient": true,
+            "profit_factor_above_1": true
+          },
+          {
+            "from": "2026-11-26",
+            "to": "2026-12-23",
+            "days": 20,
+            "trades": 8,
+            "profit_factor": 1.5985862013066627,
+            "data_sufficient": true,
+            "profit_factor_above_1": true
           }
         ],
-        "profitable_windows": 0,
-        "data_sufficient": false,
-        "passed": false,
-        "reason": "資料不足：至少一個20日窗口沒有已成交樣本"
+        "profitable_windows": 2,
+        "data_sufficient": true,
+        "passed": true,
+        "reason": "通過：三個窗口至少兩個 standard PF>1"
       },
       "passed": false
     },
@@ -206,17 +206,8 @@
         "required_profitable_windows": 2,
         "windows": [
           {
-            "from": "2026-11-20",
-            "to": "2026-12-17",
-            "days": 20,
-            "trades": 2,
-            "profit_factor": 0.6194501342366736,
-            "data_sufficient": true,
-            "profit_factor_above_1": false
-          },
-          {
-            "from": "2026-11-23",
-            "to": "2026-12-18",
+            "from": "2026-11-24",
+            "to": "2026-12-21",
             "days": 20,
             "trades": 3,
             "profit_factor": 0.38431576155034575,
@@ -224,8 +215,17 @@
             "profit_factor_above_1": false
           },
           {
-            "from": "2026-11-24",
-            "to": "2026-12-21",
+            "from": "2026-11-25",
+            "to": "2026-12-22",
+            "days": 20,
+            "trades": 3,
+            "profit_factor": 0.38431576155034575,
+            "data_sufficient": true,
+            "profit_factor_above_1": false
+          },
+          {
+            "from": "2026-11-26",
+            "to": "2026-12-23",
             "days": 20,
             "trades": 3,
             "profit_factor": 0.38431576155034575,
@@ -256,5 +256,5 @@
     ],
     "notice": "日 OHLC 只能保守模擬次一交易日當沖，不能重建盤中先後；不跨日持有，也不保證勝率或獲利。"
   },
-  "updated_at": "2026-12-22T15:51:54+00:00"
+  "updated_at": "2026-12-24T15:42:06+00:00"
 }
