@@ -120,10 +120,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +2.75%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -266,10 +265,9 @@
         "explanation": "第二日紅K吞噬首日黑K，第三日續漲確認，屬偏多型態；仍須配合位置、量價與隔日資格，不直接改分或排除。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -412,10 +410,9 @@
         "explanation": "前段黑K、中段小實體、第三日紅K收復首日實體一半以上，屬偏多反轉觀察；仍須配合位置、量價與隔日資格，不直接改分或排除。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -560,10 +557,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +2.75%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -706,10 +702,9 @@
         "explanation": "第二日紅K吞噬首日黑K，第三日續漲確認，屬偏多型態；仍須配合位置、量價與隔日資格，不直接改分或排除。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -852,10 +847,9 @@
         "explanation": "前段黑K、中段小實體、第三日紅K收復首日實體一半以上，屬偏多反轉觀察；仍須配合位置、量價與隔日資格，不直接改分或排除。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1000,10 +994,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +2.75%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1146,10 +1139,9 @@
         "explanation": "第二日紅K吞噬首日黑K，第三日續漲確認，屬偏多型態；仍須配合位置、量價與隔日資格，不直接改分或排除。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1292,10 +1284,9 @@
         "explanation": "前段黑K、中段小實體、第三日紅K收復首日實體一半以上，屬偏多反轉觀察；仍須配合位置、量價與隔日資格，不直接改分或排除。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1440,10 +1431,9 @@
         "explanation": "最近3日為連續三根黑K且收盤逐日下移，屬偏空型態；仍須配合位置、量價與隔日資格，不直接改分或排除。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TPEx"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1607,10 +1597,9 @@
         "explanation": "最近3日未形成保守定義的型態；5日收盤走高 +2.75%。只供研究，不計分。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1753,10 +1742,9 @@
         "explanation": "第二日紅K吞噬首日黑K，第三日續漲確認，屬偏多型態；仍須配合位置、量價與隔日資格，不直接改分或排除。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -1899,10 +1887,9 @@
         "explanation": "前段黑K、中段小實體、第三日紅K收復首日實體一半以上，屬偏多反轉觀察；仍須配合位置、量價與隔日資格，不直接改分或排除。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TWSE"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -2045,10 +2032,9 @@
         "explanation": "最近3日為連續三根黑K且收盤逐日下移，屬偏空型態；仍須配合位置、量價與隔日資格，不直接改分或排除。"
       },
       "day_trading_eligibility": {
+        "eligible": false,
         "source_date": "2026-12-24",
-        "eligible": true,
-        "reason": "eligible",
-        "source": "TPEx"
+        "reason": "market_closed"
       },
       "broker_risk_research": {
         "version": "broker-risk-v1",
@@ -17816,23 +17802,53 @@
   "sources": [
     "官方逐日批次資料",
     "https://www.twse.com.tw/rwd/zh/dayTrading/TWTB4U",
-    "https://www.tpex.org.tw/openapi/v1/tpex_securities"
+    "https://www.tpex.org.tw/openapi/v1/tpex_securities",
+    "https://www.tpex.org.tw/storage/eb_data/11411/114007545811-1.pdf"
   ],
   "updated_at": "2026-12-24T15:42:55+00:00",
   "execution_eligibility": {
     "version": "official-day-trade-v1",
     "source_date": "2026-12-24",
-    "execution_for_signal_date": "signal_date_only_recheck_required",
+    "requested_date": "2026-12-25",
+    "execution_for_signal_date": "paused_no_new_official_session",
     "enforced": true,
     "score_effect": "none",
-    "eligible_count": 4,
-    "filtered_count": 0,
-    "filtered_out": [],
-    "sources": [
-      "https://www.twse.com.tw/rwd/zh/dayTrading/TWTB4U",
-      "https://www.tpex.org.tw/openapi/v1/tpex_securities"
+    "eligible_count": 0,
+    "filtered_count": 4,
+    "filtered_out": [
+      {
+        "code": "1101",
+        "name": "台泥",
+        "direction": "long",
+        "reason": "market_closed",
+        "source_date": "2026-12-24"
+      },
+      {
+        "code": "3702",
+        "name": "大聯大",
+        "direction": "long",
+        "reason": "market_closed",
+        "source_date": "2026-12-24"
+      },
+      {
+        "code": "6416",
+        "name": "瑞祺電通",
+        "direction": "long",
+        "reason": "market_closed",
+        "source_date": "2026-12-24"
+      },
+      {
+        "code": "1815",
+        "name": "富喬",
+        "direction": "short",
+        "reason": "market_closed",
+        "source_date": "2026-12-24"
+      }
     ],
-    "notice": "官方當沖資格屬執行限制，不改變策略分數；空方另排除暫停先賣後買標的。"
+    "sources": [
+      "https://www.tpex.org.tw/storage/eb_data/11411/114007545811-1.pdf"
+    ],
+    "notice": "官方市場休市；沿用最後完整交易日觀察資料，所有可執行訊號暫停。"
   },
   "broker_risk_research": {
     "version": "broker-risk-v1",
@@ -17856,6 +17872,17 @@
     "complete_trading_days": 6,
     "latest_complete_date": "2026-12-24",
     "network_requests": 0,
-    "cache_hits": 24
+    "cache_hits": 24,
+    "latest_official_quote_date": "2026-12-24",
+    "carried_forward": true,
+    "session_checked_at": "2026-12-25T11:19:40+08:00"
+  },
+  "market_session": {
+    "status": "paused_no_new_official_session",
+    "requested_date": "2026-12-25",
+    "latest_official_date": "2026-12-24",
+    "notice": "2026-12-25 官方市場休市；沿用 2026-12-24 觀察資料並暫停執行。",
+    "closure_reason": "tpex_calendar_holiday",
+    "closure_source": "https://www.tpex.org.tw/storage/eb_data/11411/114007545811-1.pdf"
   }
 }
